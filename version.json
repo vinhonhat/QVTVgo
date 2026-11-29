@@ -1,7 +1,8 @@
 {
-  "versionCode": 50,
+  "versionCode": 51,
   "versionName": "0.5.1",
-  "apkUrl": "PASTE_DIRECT_APK_URL_HERE",
-  "notes": "QVTVgo 0.5.0: GitHub channels, multi-source S1/S2/S3, OTA release.",
+  "apkUrl": "https://github.com/vinhonhat/QVTVgo/releases/download/v0.5.1/QVTVgo-v0.5.1-release.apk",
+  "sha256": "6fb420fcd75519621c0aa9dc5f2443f8d72f80fd5713537cc3f9e596e25df705",
+  "notes": "Giao diện toàn màn hình mới, phát liền mạch",
   "force": false
 }

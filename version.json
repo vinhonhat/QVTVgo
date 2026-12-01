@@ -1,8 +1,8 @@
 {
-  "versionCode": 52,
-  "versionName": "0.5.2",
-  "apkUrl": "https://github.com/vinhonhat/QVTVgo/releases/download/v0.5.1/QVTVgo-v0.5.2-release.apk",
-  "sha256": "0d1ed1f2273de42dc0028e093558b87fbf6af0c58ba8b21e5444ac37abb701b3",
-  "notes": "Giao diện toàn màn hình mới, logo thay đổi, thêm ảnh cho kênh",
+  "versionCode": 55,
+  "versionName": "0.5.5",
+  "apkUrl": "https://github.com/vinhonhat/QVTVgo/releases/download/v0.5.1/QVTVgo-v0.5.7-release.apk",
+  "sha256": "6ed9a43bb16d47f81b202d8cbb6c52f6b1e2e484c7097cdec576ae556e485662",
+  "notes": "thay đổi cách hiển thị kênh, lọc kênh và cập nhật lại kênh bị lỗi, thêm ảnh cho kênh",
   "force": false
 }

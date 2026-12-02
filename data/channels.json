@@ -216,6 +216,309 @@
         }
       ]
     },
+
+
+    {
+      "id": "sctv1",
+      "name": "SCTV1",
+      "category": "SCTV",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo GitHub",
+          "quality": "",
+          "url": "https://live.fptplay53.net/live/media/vtv10/live247-hls-avc/index.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "sctv2",
+      "name": "SCTV2",
+      "category": "SCTV",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo GitHub",
+          "quality": "",
+          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv2/master.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "sctv3",
+      "name": "SCTV3",
+      "category": "SCTV",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo GitHub",
+          "quality": "",
+          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/bsod999cuteptgyoutuber/1234567890/manifest/sctv3/master.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "sctv4",
+      "name": "SCTV4",
+      "category": "SCTV",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo GitHub",
+          "quality": "",
+          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv4/master.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "sctv5",
+      "name": "SCTV5",
+      "category": "SCTV",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo GitHub",
+          "quality": "",
+          "url": "https://live.fptplay53.net/live/media/vtv10/live247-hls-avc/index.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "sctv6",
+      "name": "SCTV6",
+      "category": "SCTV",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo GitHub",
+          "quality": "",
+          "url": "https://live.fptplay53.net/live/media/vtv10/live247-hls-avc/index.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "sctv7",
+      "name": "SCTV7",
+      "category": "SCTV",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo GitHub",
+          "quality": "",
+          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv7/master.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "sctv8",
+      "name": "SCTV8",
+      "category": "SCTV",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo GitHub",
+          "quality": "",
+          "url": "https://live.fptplay53.net/live/media/vtv10/live247-hls-avc/index.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "sctv9",
+      "name": "SCTV9",
+      "category": "SCTV",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo GitHub",
+          "quality": "",
+          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv9/master.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "sctv10",
+      "name": "SCTV10",
+      "category": "SCTV",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo GitHub",
+          "quality": "",
+          "url": "https://live.fptplay53.net/live/media/vtv10/live247-hls-avc/index.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "sctv11",
+      "name": "SCTV11",
+      "category": "SCTV",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo GitHub",
+          "quality": "",
+          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv11/master.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "sctv12",
+      "name": "SCTV12",
+      "category": "SCTV",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo GitHub",
+          "quality": "",
+          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv12/master.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "sctv13",
+      "name": "SCTV13",
+      "category": "SCTV",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo GitHub",
+          "quality": "",
+          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv13/master.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "sctv14",
+      "name": "SCTV14",
+      "category": "SCTV",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo GitHub",
+          "quality": "",
+          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv14/master.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "sctv15",
+      "name": "SCTV15",
+      "category": "SCTV",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo GitHub",
+          "quality": "",
+          "url": "https://live.fptplay53.net/live/media/vtv10/live247-hls-avc/index.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "sctv16",
+      "name": "SCTV16",
+      "category": "SCTV",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo GitHub",
+          "quality": "",
+          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv16/master.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "sctv17",
+      "name": "SCTV17",
+      "category": "SCTV",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo GitHub",
+          "quality": "",
+          "url": "https://live.fptplay53.net/live/media/vtv10/live247-hls-avc/index.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "sctv18",
+      "name": "SCTV18",
+      "category": "SCTV",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo GitHub",
+          "quality": "",
+          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv18/master.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "sctv19",
+      "name": "SCTV19",
+      "category": "SCTV",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo GitHub",
+          "quality": "",
+          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv19/master.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "sctv20",
+      "name": "SCTV20",
+      "category": "SCTV",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo GitHub",
+          "quality": "",
+          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv20/master.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "sctv21",
+      "name": "SCTV21",
+      "category": "SCTV",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo GitHub",
+          "quality": "",
+          "url": "https://live.fptplay53.net/live/media/vtv10/live247-hls-avc/index.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "sctv22",
+      "name": "SCTV22",
+      "category": "SCTV",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo GitHub",
+          "quality": "",
+          "url": "https://live.fptplay53.net/live/media/vtv10/live247-hls-avc/index.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "sctv23",
+      "name": "SCTV Phim Tổng Hợp",
+      "category": "SCTV",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo GitHub",
+          "quality": "",
+          "url": "https://live.fptplay53.net/live/media/vtv10/live247-hls-avc/index.m3u8"
+        }
+      ]
+    },
+
+
     {
       "id": "htv1",
       "name": "HTV1",

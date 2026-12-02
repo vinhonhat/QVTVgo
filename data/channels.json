@@ -901,7 +901,7 @@
         {
           "label": "QVTVgo GitHub",
           "quality": "",
-          "url": "https://live.fptplay53.net/epzsd1/khanhhoa_hls.smil/chunklist.m3u8"
+          "url": "https://cdnbaokhanhhoa.com/live/1332e3a79e27_std.m3u8"
         }
       ]
     },
@@ -914,7 +914,7 @@
         {
           "label": "QVTVgo GitHub",
           "quality": "",
-          "url": "https://live.fptplay53.net/epzsd1/khanhhoa01_hls.smil/chunklist.m3u8"
+          "url": "https://cdnbaokhanhhoa.com/live/90405a889081_std.m3u8"
         }
       ]
     },
@@ -992,7 +992,7 @@
         {
           "label": "QVTVgo GitHub",
           "quality": "",
-          "url": "http://118.107.85.4:1935/live/smil:CRTV.smil/playlist.m3u8"
+          "url": "http://luuchieu.truyenhinhso.vn/media/live/FEC4E26FBD78CE924E91BC03/index.m3u8"
         }
       ]
     },
@@ -1421,7 +1421,20 @@
         {
           "label": "QVTVgo GitHub",
           "quality": "",
-          "url": "https://live.fptplay53.net/epzsd1/dongthap_vhls.smil/chunklist.m3u8"
+          "url": "https://618b88f69e53b.streamlock.net/THDT/thdttv/playlist.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "dong-thap-2",
+      "name": "Đồng Tháp 2",
+      "category": "Địa phương",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo GitHub",
+          "quality": "",
+          "url": "https://618b88f69e53b.streamlock.net/THDT2/thdttv2/chunklist.m3u8"
         }
       ]
     },

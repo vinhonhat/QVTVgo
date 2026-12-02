@@ -771,7 +771,7 @@
         {
           "label": "QVTVgo GitHub",
           "quality": "",
-          "url": "http://luuchieu.truyenhinhso.vn/media/live/5609ACBAE41E5281B3F67282/index.m3u8"
+          "url": "https://live.fptplay53.net/epzsd1/lamdong02_hls.smil/chunklist.m3u8"
         }
       ]
     },
@@ -1525,6 +1525,19 @@
           "label": "QVTVgo GitHub",
           "quality": "",
           "url": "https://play.vovgiaothong.vn/live/gthn/playlist.m3u8"
+        }
+      ]
+    },
+        {
+      "id": "vov-giao-thong-ho-chi-minh",
+      "name": "VOV Giao Thông HCM",
+      "category": "VOV",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo GitHub",
+          "quality": "",
+          "url": "https://str.vov.gov.vn/vovlive/vovGTHCM.sdp_aac/chunklist.m3u8"
         }
       ]
     },

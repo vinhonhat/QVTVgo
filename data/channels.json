@@ -641,7 +641,7 @@
         {
           "label": "QVTVgo GitHub",
           "quality": "",
-          "url": "https://live.fptplay53.net/live/media/vinhlong1/live247-hls-avc/index.m3u8"
+          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/dp-vinhlong1tv/playlist_720p.m3u8"
         }
       ]
     },
@@ -654,7 +654,7 @@
         {
           "label": "QVTVgo GitHub",
           "quality": "",
-          "url": "https://live.fptplay53.net/live/media/vinhlong2/live247-hls-avc/index.m3u8"
+          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=26"
         }
       ]
     },
@@ -667,7 +667,33 @@
         {
           "label": "QVTVgo GitHub",
           "quality": "",
-          "url": "https://live.fptplay53.net/live/media/vinhlong3/live247-hls-avc/index.m3u8"
+          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=219"
+        }
+      ]
+    },
+        {
+      "id": "th-vinh-long-4",
+      "name": "Vĩnh Long 4",
+      "category": "Địa phương",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo GitHub",
+          "quality": "",
+          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=220"
+        }
+      ]
+    },
+        {
+      "id": "th-vinh-long-5",
+      "name": "Vĩnh Long 5",
+      "category": "Địa phương",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo GitHub",
+          "quality": "",
+          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=91"
         }
       ]
     },
@@ -1343,7 +1369,7 @@
         {
           "label": "QVTVgo GitHub",
           "quality": "",
-          "url": "https://live.fptplay53.net/epzsd1/camau_hls.smil/chunklist.m3u8"
+          "url": "https://tv.ctvcamau.vn/live/tv/tv.m3u8"
         }
       ]
     },

@@ -920,14 +920,14 @@
     },
     {
       "id": "hanoitv1-hd",
-      "name": "HanoiTV1 HD",
+      "name": "Hà Nội TV1 HD",
       "category": "Địa phương",
       "enabled": true,
       "sources": [
         {
           "label": "QVTVgo GitHub",
           "quality": "HD",
-          "url": "https://cloudstreamhntv.tek4tv.vn/capture/smil:HN1.smil/playlist.m3u8"
+          "url": "http://luuchieu.truyenhinhso.vn/media/live/D8F673B9DBBAECC4D440A0B4/index.m3u8"
         }
       ]
     },

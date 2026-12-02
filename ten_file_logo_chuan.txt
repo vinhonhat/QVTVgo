@@ -1,0 +1,68 @@
+﻿DANH SACH TEN FILE LOGO CHUAN (thu muc Logo_TV, dinh dang .png, chu thuong, khong dau, viet lien)
+Dinh dang:  Ten kenh  ->  ten file chuan   [neu khong hien thi thu: ten phu]
+
+== TV - Tổng hợp ==
+Da Vinci  ->  davinci.png
+KiX  ->  kix.png
+TVB VIỆT NAM  ->  tvbvietnam.png
+
+== TV - VTV ==
+
+== TV - HTV ==
+
+== TV - Giải trí ==
+
+== TV - Thiết yếu ==
+
+== TV - Địa phương ==
+An Giang 1  ->  angiang1.png
+An Giang 3  ->  angiang3.png
+Cần Thơ 3  ->  cantho3.png
+Lâm Đồng 3  ->  lamdong3.png   [phu: lamong3.png]
+Gia Lai  ->  gialai.png
+Thừa Thiên Huế  ->  thuathienhue.png
+Quảng Ngãi  ->  quangngai.png
+Hà Tĩnh  ->  hatinh.png
+Quảng Ninh 3  ->  quangninh3.png
+Sơn La  ->  sonla.png
+Tuyên Quang  ->  tuyenquang.png
+An Giang 2  ->  angiang2.png
+Cà Mau  ->  camau.png
+Cần Thơ 1  ->  cantho1.png
+Cần Thơ 2  ->  cantho2.png
+Đồng Tháp 1  ->  dongthap1.png   [phu: ongthap1.png]
+Điện Biên  ->  dienbien.png   [phu: ienbien.png]
+Thanh Hóa  ->  thanhhoa.png
+
+== TV - HTV ==
+== TV - VTV ==
+VTV6 FPT  ->  vtv6fpt.png
+VTV7 FPT  ->  vtv7fpt.png
+VTVPrime 1  ->  vtvprime1.png
+VTVPrime 2  ->  vtvprime2.png
+VTVPrime 3  ->  vtvprime3.png
+VTVPrime 4  ->  vtvprime4.png
+VTVPrime 5  ->  vtvprime5.png
+VTVPrime 6  ->  vtvprime6.png
+VTVPrime 7  ->  vtvprime7.png
+VTVPrime 8  ->  vtvprime8.png
+VTVPrime 9  ->  vtvprime9.png
+VTVPrime 10  ->  vtvprime10.png
+
+
+
+== Radio - VOV ==
+
+== Radio - FM Việt Nam ==
+VOV FM 87.7  ->  vovfm877.png
+
+== Radio - Địa phương ==
+LSTV Lạng Sơn Radio  ->  lstvlangsonradio.png
+NTV Ninh Bình Radio  ->  ntvninhbinhradio.png
+Quảng Ninh  ->  quangninh.png
+
+== Radio - FM Việt Nam ==
+Sài Gòn  ->  saigon.png
+Cộng Đồng Hà Nội  ->  congdonghanoi.png   [phu: congonghanoi.png]
+Chạm Radio  ->  chamradio.png
+99.8 Radio  ->  998radio.png

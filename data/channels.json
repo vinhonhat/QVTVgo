@@ -628,7 +628,7 @@
         {
           "label": "QVTVgo GitHub",
           "quality": "",
-          "url": "https://live.fptplay53.net/fnxhd1/vntoday_vhls.smil/chunklist.m3u8"
+          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=201"
         }
       ]
     },
@@ -797,7 +797,7 @@
         {
           "label": "QVTVgo GitHub",
           "quality": "",
-          "url": "https://live.fptplay53.net/epzsd1/lamdong02_hls.smil/chunklist.m3u8"
+          "url": "http://luuchieu.truyenhinhso.vn/media/live/5609ACBAE41E5281B3F67282/index.m3u8"
         }
       ]
     },
@@ -1070,7 +1070,7 @@
         {
           "label": "QVTVgo GitHub",
           "quality": "",
-          "url": "https://live.fptplay53.net/fnxsd1/laocai_hls.smil/chunklist.m3u8"
+          "url": "https://live.baolaocai.vn/channel2/stream.m3u8"
         }
       ]
     },
@@ -1109,7 +1109,20 @@
         {
           "label": "QVTVgo GitHub",
           "quality": "",
-          "url": "https://live.fptplay53.net/fnxsd1/phutho_hls.smil/chunklist.m3u8"
+          "url": "http://luuchieu.truyenhinhso.vn/media/live/CE1E70274C63655E3F35FE4E/index.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "th-ninh-binh",
+      "name": "Ninh Bình",
+      "category": "Địa phương",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo GitHub",
+          "quality": "",
+          "url": "https://live.mediatech.vn/live/28597f8fd7ea5064d0f84ab00b3699dfd86/playlist.m3u8"
         }
       ]
     },
@@ -1122,7 +1135,7 @@
         {
           "label": "QVTVgo GitHub",
           "quality": "",
-          "url": "https://live.baoquangninh.vn/qtvlive/tv1live.m3u8"
+          "url": "https://cdn.baoquangninh.vn/live/285f5e4256ea38d48eebdc6175909c847fe/chunklist.m3u8"
         }
       ]
     },

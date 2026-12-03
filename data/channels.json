@@ -1665,7 +1665,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://str.vov.gov.vn/vovlive/vov1vov5Vietnamese.sdp_aac/playlist.m3u8"
         }
@@ -1678,7 +1678,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://audio-lss.vov.vn/live/vov2.m3u8"
         },
@@ -1696,7 +1696,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://audio-lss.vov.vn/live/vov3.m3u8"
         },
@@ -1714,7 +1714,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://audio-lss.vov.vn/live/vov4.m3u8"
         }
@@ -1727,7 +1727,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://audio-lss.vov.vn/live/vov5.m3u8"
         }
@@ -1740,7 +1740,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://audio-lss.vov.vn/live/vov24_7.m3u8"
         }
@@ -1748,12 +1748,12 @@
     },
     {
       "id": "vov-giao-thong-ha-noi",
-      "name": "VOV Giao Thông Hà Nội",
+      "name": "VOVGT Hà Nội",
       "category": "VOV",
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://play.vovgiaothong.vn/live/gthn/playlist.m3u8"
         },
@@ -1766,12 +1766,12 @@
     },
     {
       "id": "vov-giao-thong-ho-chi-minh",
-      "name": "VOV Giao Thông HCM",
+      "name": "VOVGT HCM",
       "category": "VOV",
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://str.vov.gov.vn/vovlive/vovGTHCM.sdp_aac/chunklist.m3u8"
         }
@@ -1784,7 +1784,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://strm.voh.com.vn/radio/channel5/playlist.m3u8"
         }
@@ -1797,7 +1797,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "http://kythuatphatthanhtruyenhinh.vov.gov.vn:8001/"
         }
@@ -1810,7 +1810,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://live.baoquangninh.vn/qtvlive/qnr1.m3u8"
         }
@@ -1823,7 +1823,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://stream.zeno.fm/yvzaxu2qe7duv"
         }
@@ -1836,7 +1836,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://ha-noi-community-radio.radiocult.fm/stream"
         }
@@ -1849,7 +1849,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://vnno-ne-2-tf-multi-playlist-zmp3.zmdcdn.me/j20SDlO5EQk/zhls/playback-realtime/audio/59a2ee0ed24b3b15625a/audio.m3u8"
         }
@@ -1862,7 +1862,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://stream.zeno.fm/jxniabwipmhtv"
         }
@@ -1871,7 +1871,7 @@
     {
       "id": "vov4-tay-nguyen",
       "name": "VOV4 TÂY NGUYÊN",
-      "category": "Tổng hợp",
+      "category": "VOV",
       "enabled": true,
       "sources": [
         {
@@ -1884,7 +1884,7 @@
     {
       "id": "vov5-world",
       "name": "VOV5 WORLD",
-      "category": "Tổng hợp",
+      "category": "VOV",
       "enabled": true,
       "sources": [
         {
@@ -1896,8 +1896,8 @@
     },
     {
       "id": "vov-giao-thong-duyen-hai",
-      "name": "VOV Giao thông Duyên hải",
-      "category": "Tổng hợp",
+      "name": "VOVGT Duyên hải",
+      "category": "VOV",
       "enabled": true,
       "sources": [
         {
@@ -1909,8 +1909,8 @@
     },
     {
       "id": "btv-radio-pt-tp-bac-ninh",
-      "name": "BTV Radio - PT TP. BẮC NINH",
-      "category": "Tổng hợp",
+      "name": "BTV BẮC NINH",
+      "category": "Địa phương",
       "enabled": true,
       "sources": [
         {
@@ -1922,8 +1922,8 @@
     },
     {
       "id": "dnrt-radio-pt-tp-da-nang",
-      "name": "ĐNRT Radio - PT. TP. ĐÀ NẴNG",
-      "category": "Tổng hợp",
+      "name": "ĐNRT ĐÀ NẴNG",
+      "category": "Địa phương",
       "enabled": true,
       "sources": [
         {
@@ -1935,8 +1935,8 @@
     },
     {
       "id": "dnnrtv-radio-pt-tp-dong-nai",
-      "name": "ĐNNRTV Radio - PT. TP. ĐỒNG NAI",
-      "category": "Tổng hợp",
+      "name": "ĐNNRTV ĐỒNG NAI",
+      "category": "Địa phương",
       "enabled": true,
       "sources": [
         {
@@ -1948,8 +1948,8 @@
     },
     {
       "id": "qttv-radio-pt-quang-tri-hd",
-      "name": "QTTV Radio - PT. QUẢNG TRỊ HD",
-      "category": "Tổng hợp",
+      "name": "QTTV QUẢNG TRỊ",
+      "category": "Địa phương",
       "enabled": true,
       "sources": [
         {
@@ -1961,8 +1961,8 @@
     },
     {
       "id": "gtv-radio-pt-gia-lai",
-      "name": "GTV Radio - PT. GIA LAI",
-      "category": "Tổng hợp",
+      "name": "GTV GIA LAI",
+      "category": "Địa phương",
       "enabled": true,
       "sources": [
         {
@@ -1974,8 +1974,8 @@
     },
     {
       "id": "thvl-audio-pt-vinh-long",
-      "name": "THVL Audio - PT. VĨNH LONG",
-      "category": "Tổng hợp",
+      "name": "THVL VĨNH LONG",
+      "category": "Địa phương",
       "enabled": true,
       "sources": [
         {
@@ -1988,7 +1988,7 @@
     {
       "id": "vov-english-24-7",
       "name": "VOV ENGLISH 24/7",
-      "category": "Tổng hợp",
+      "category": "VOV",
       "enabled": true,
       "sources": [
         {

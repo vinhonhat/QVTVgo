@@ -8,7 +8,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://live.fptplay53.net/fnxhd2/davincihd_vhls.smil/chunklist.m3u8"
         }
@@ -21,7 +21,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://live.fptplay53.net/fnxhd2/kixhd_vhls.smil/chunklist.m3u8"
         }
@@ -34,14 +34,12 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "FHD",
           "url": "https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist1080p.m3u8"
         }
       ]
     },
-
-    
     {
       "id": "vtv1",
       "name": "VTV1",
@@ -49,25 +47,25 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo v5",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://luuchieu.truyenhinhso.vn/media/live/C90B082632CD4A75F4B3EDB3/index.m3u8"
         }
       ]
     },
-    { 
+    {
       "id": "vtv2",
       "name": "VTV2",
       "category": "VTV",
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv2/master.m3u8"
         },
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "http://125hvt.ddns.net:21585/vtv2/playlist.m3u8"
         }
@@ -80,7 +78,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv3/master.m3u8"
         }
@@ -93,7 +91,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv4/master.m3u8"
         }
@@ -106,13 +104,12 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=110"
         }
       ]
     },
-    
     {
       "id": "vtv5-tay-nam-bo",
       "name": "VTV5 Tây Nam Bộ",
@@ -120,7 +117,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5tnb/master.m3u8"
         }
@@ -133,13 +130,12 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5tn/master.m3u8"
         }
       ]
     },
-
     {
       "id": "vtv6",
       "name": "VTV6",
@@ -147,18 +143,12 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
-          "quality": "",
-          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv6/master.m3u8"
-        },
-        {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://vips-livecdn.fptplay.net/live/media/vtv6/live247-hls-avc/vtv6-avc1_5600000=10000-mp4a_131600=20000.m3u8"
         }
       ]
     },
-    
     {
       "id": "vtv7",
       "name": "VTV7",
@@ -166,12 +156,12 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv7/master.m3u8"
         },
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://vips-livecdn.fptplay.net/live/media/vtv7/live247-hls-avc/vtv7-avc1_5600000=10000-mp4a_131600=20000.m3u8"
         }
@@ -184,7 +174,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv8/master.m3u8"
         }
@@ -197,7 +187,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv9/master.m3u8"
         }
@@ -210,19 +200,17 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv6/master.m3u8"
         },
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://live.fptplay53.net/live/media/vtv10/live247-hls-avc/index.m3u8"
         }
       ]
     },
-
-
     {
       "id": "sctv1",
       "name": "SCTV1",
@@ -230,9 +218,9 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
-          "url": "https://live.fptplay53.net/live/media/vtv10/live247-hls-avc/index.m3u8"
+          "url": ""
         }
       ]
     },
@@ -243,7 +231,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv2/master.m3u8"
         }
@@ -256,7 +244,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/bsod999cuteptgyoutuber/1234567890/manifest/sctv3/master.m3u8"
         }
@@ -269,7 +257,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv4/master.m3u8"
         }
@@ -282,9 +270,9 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
-          "url": "https://live.fptplay53.net/live/media/vtv10/live247-hls-avc/index.m3u8"
+          "url": ""
         }
       ]
     },
@@ -295,9 +283,9 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
-          "url": "https://live.fptplay53.net/live/media/vtv10/live247-hls-avc/index.m3u8"
+          "url": ""
         }
       ]
     },
@@ -308,7 +296,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv7/master.m3u8"
         }
@@ -321,9 +309,9 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
-          "url": "https://live.fptplay53.net/live/media/vtv10/live247-hls-avc/index.m3u8"
+          "url": ""
         }
       ]
     },
@@ -334,7 +322,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv9/master.m3u8"
         }
@@ -347,9 +335,9 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
-          "url": "https://live.fptplay53.net/live/media/vtv10/live247-hls-avc/index.m3u8"
+          "url": ""
         }
       ]
     },
@@ -360,7 +348,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv11/master.m3u8"
         }
@@ -373,7 +361,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv12/master.m3u8"
         }
@@ -386,7 +374,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv13/master.m3u8"
         }
@@ -399,7 +387,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv14/master.m3u8"
         }
@@ -412,9 +400,9 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
-          "url": "https://live.fptplay53.net/live/media/vtv10/live247-hls-avc/index.m3u8"
+          "url": ""
         }
       ]
     },
@@ -425,7 +413,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv16/master.m3u8"
         }
@@ -438,9 +426,9 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
-          "url": "https://live.fptplay53.net/live/media/vtv10/live247-hls-avc/index.m3u8"
+          "url": ""
         }
       ]
     },
@@ -451,7 +439,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv18/master.m3u8"
         }
@@ -464,7 +452,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv19/master.m3u8"
         }
@@ -477,7 +465,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv20/master.m3u8"
         }
@@ -490,9 +478,9 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
-          "url": "https://live.fptplay53.net/live/media/vtv10/live247-hls-avc/index.m3u8"
+          "url": ""
         }
       ]
     },
@@ -503,9 +491,9 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
-          "url": "https://live.fptplay53.net/live/media/vtv10/live247-hls-avc/index.m3u8"
+          "url": ""
         }
       ]
     },
@@ -516,14 +504,12 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
-          "url": "https://live.fptplay53.net/live/media/vtv10/live247-hls-avc/index.m3u8"
+          "url": ""
         }
       ]
     },
-
-
     {
       "id": "htv1",
       "name": "HTV1",
@@ -531,7 +517,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=190"
         }
@@ -544,7 +530,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://live.fptplay53.net/epzhd1/htv2hd_vhls.smil/chunklist.m3u8"
         }
@@ -557,7 +543,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://live.fptplay53.net/epzhd1/htv3_hls.smil/chunklist.m3u8"
         }
@@ -570,7 +556,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=9"
         }
@@ -583,7 +569,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=151"
         }
@@ -596,7 +582,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=193"
         }
@@ -609,7 +595,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://live.fptplay53.net/epzhd1/htv9hd_vhls.smil/chunklist.m3u8"
         }
@@ -622,7 +608,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://live.fptplay53.net/epzhd1/htvcmusic_vhls.smil/chunklist.m3u8"
         }
@@ -635,7 +621,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://live.fptplay53.net/epzhd1/htvcdulich_vhls.smil/chunklist.m3u8"
         }
@@ -648,7 +634,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=11"
         }
@@ -661,7 +647,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=15"
         }
@@ -674,7 +660,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://live.fptplay53.net/epzhd1/htvcphunu_vhls.smil/chunklist.m3u8"
         }
@@ -687,7 +673,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=13"
         }
@@ -700,7 +686,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://live.fptplay53.net/epzhd1/htvcplus_vhls.smil/chunklist.m3u8"
         }
@@ -713,7 +699,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=180"
         }
@@ -726,7 +712,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://vpsttt.vietanhtv.top/tv360/tv360.php?id=175"
         }
@@ -739,7 +725,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=181"
         }
@@ -752,7 +738,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=182"
         }
@@ -765,7 +751,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=136"
         }
@@ -778,7 +764,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=178"
         }
@@ -791,7 +777,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=189"
         }
@@ -804,7 +790,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=176"
         }
@@ -817,7 +803,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=184"
         }
@@ -830,7 +816,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=185"
         }
@@ -843,7 +829,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=186"
         }
@@ -856,7 +842,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=177"
         }
@@ -869,7 +855,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=187"
         }
@@ -882,7 +868,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=179"
         }
@@ -895,7 +881,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=188"
         }
@@ -908,7 +894,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "HD",
           "url": "http://luuchieu.truyenhinhso.vn/media/live/74CE8EB8C9F813053E704DE6/index.m3u8"
         }
@@ -921,7 +907,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "HD",
           "url": "https://qpvn.vn/live/qpvn/master.m3u8"
         }
@@ -934,7 +920,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=201"
         }
@@ -947,7 +933,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/dp-vinhlong1tv/playlist_720p.m3u8"
         }
@@ -960,7 +946,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=26"
         }
@@ -973,33 +959,33 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=219"
         }
       ]
     },
-        {
+    {
       "id": "th-vinh-long-4",
       "name": "Vĩnh Long 4",
       "category": "Địa phương",
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=220"
         }
       ]
     },
-        {
+    {
       "id": "th-vinh-long-5",
       "name": "Vĩnh Long 5",
       "category": "Địa phương",
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=91"
         }
@@ -1012,7 +998,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://live.fptplay53.net/epzsd1/angiang01_hls.smil/chunklist.m3u8"
         }
@@ -1025,7 +1011,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://live.fptplay53.net/epzsd1/angiang03_hls.smil/chunklist.m3u8"
         }
@@ -1038,7 +1024,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://live.fptplay53.net/epzsd1/cantho03_hls.smil/chunklist.m3u8"
         }
@@ -1051,7 +1037,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "http://118.107.85.4:1935/live/smil:DNTV1.smil/playlist.m3u8"
         }
@@ -1064,7 +1050,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "http://118.107.85.4:1935/live/smil:DNTV2.smil/playlist.m3u8"
         }
@@ -1077,7 +1063,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://618b88f69e53b.streamlock.net/THDT2/thdttv2/playlist.m3u8"
         }
@@ -1090,7 +1076,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "http://luuchieu.truyenhinhso.vn/media/live/60142775E3B8083AB9D76E29/index.m3u8"
         }
@@ -1103,7 +1089,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "http://luuchieu.truyenhinhso.vn/media/live/5609ACBAE41E5281B3F67282/index.m3u8"
         }
@@ -1116,7 +1102,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://cloudstreamthdn.tek4tv.vn/live/smil:daknong.smil/playlist.m3u8"
         }
@@ -1129,7 +1115,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://live.mediatech.vn/live/2851dc2c9af68834814a89e61db0faee561/playlist.m3u8"
         }
@@ -1142,7 +1128,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "HD",
           "url": "https://live.mediatech.vn/live/285b59a111d76974225a8e3004bfc31a509/playlist.m3u8"
         }
@@ -1155,7 +1141,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "HD",
           "url": "https://live.mediatech.vn/live/2859145290d0d7947ef88b6240123b62474/playlist.m3u8"
         }
@@ -1168,7 +1154,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://cdn.drt.vn/live/285a27750861b964c27af22091662a74f2f/playlist.m3u8"
         }
@@ -1181,7 +1167,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://live.fptplay53.net/epzsd1/gialai01_hls.smil/chunklist.m3u8"
         }
@@ -1194,7 +1180,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://live.huetv.com.vn/TRT-Online/playlist.m3u8"
         }
@@ -1207,7 +1193,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://cdnbaokhanhhoa.com/live/1332e3a79e27_std.m3u8"
         }
@@ -1220,7 +1206,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://cdnbaokhanhhoa.com/live/90405a889081_std.m3u8"
         }
@@ -1233,7 +1219,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://live.mediatech.vn/live/285aaa79b4b265a457d81bb72bc32e2c114/playlist.m3u8"
         }
@@ -1246,7 +1232,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://live.fptplay53.net/epzsd1/quangtri_hls.smil/chunklist.m3u8"
         }
@@ -1259,7 +1245,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "HD",
           "url": "http://luuchieu.truyenhinhso.vn/media/live/D8F673B9DBBAECC4D440A0B4/index.m3u8"
         }
@@ -1272,7 +1258,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "HD",
           "url": "http://luuchieu.truyenhinhso.vn/media/live/1FCC257A30175B8AC7BC4B3F/index.m3u8"
         }
@@ -1285,7 +1271,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://live.mediatech.vn/live/285f5f227e988ab4445a2138091d3d62e8d/playlist.m3u8"
         }
@@ -1298,7 +1284,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "http://luuchieu.truyenhinhso.vn/media/live/FEC4E26FBD78CE924E91BC03/index.m3u8"
         }
@@ -1311,7 +1297,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://live.fptplay53.net/fnxsd1/hatinh_hls.smil/chunklist.m3u8"
         }
@@ -1324,7 +1310,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://live.mediatech.vn/live/285a4c99665fdf84e94956c66bc7dc7eb5d/playlist.m3u8"
         }
@@ -1337,7 +1323,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://live.mediatech.vn/live/28548ca35823d41426d8b3da7ed82bdab13/playlist.m3u8"
         }
@@ -1350,7 +1336,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://live.mediatech.vn/live/285f5449d7d7d2946e0bd2d54b7e60f25a4/playlist.m3u8"
         }
@@ -1363,7 +1349,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://stream.langsontv.vn/live/285c78da0c246524c90917842f8de03bd21/playlist.m3u8"
         }
@@ -1376,7 +1362,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://live.baolaocai.vn/channel2/stream.m3u8"
         }
@@ -1389,7 +1375,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://live.mediatech.vn/live/28597f8fd7ea5064d0f84ab00b3699dfd86/playlist.m3u8"
         }
@@ -1402,7 +1388,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://live.mediatech.vn/live/2859591eef2e92249b682db021f4247c364/playlist.m3u8"
         }
@@ -1415,7 +1401,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "http://luuchieu.truyenhinhso.vn/media/live/CE1E70274C63655E3F35FE4E/index.m3u8"
         }
@@ -1428,7 +1414,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://live.mediatech.vn/live/28597f8fd7ea5064d0f84ab00b3699dfd86/playlist.m3u8"
         }
@@ -1441,7 +1427,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://cdn.baoquangninh.vn/live/285f5e4256ea38d48eebdc6175909c847fe/chunklist.m3u8"
         }
@@ -1454,7 +1440,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://live.baoquangninh.vn/qtvlive/tv3live.m3u8"
         }
@@ -1467,7 +1453,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://live.mediatech.vn/live/28595222e707a364251b8724717894baa46/playlist.m3u8"
         }
@@ -1480,7 +1466,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://streaming.thainguyentv.vn/hls/livestream.m3u8"
         }
@@ -1493,7 +1479,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://live.fptplay53.net/fnxsd1/tuyenquang_hls.smil/chunklist.m3u8"
         }
@@ -1506,7 +1492,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://live.fptplay53.net/live/media/htvthethao/live247-hls-avc/index.m3u8"
         }
@@ -1516,10 +1502,10 @@
       "id": "vtv6-fpt",
       "name": "VTV6 FPT",
       "category": "VTV",
-      "enabled": false,
+      "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://vips-livecdn.fptplay.net/live/media/vtv6/live247-hls-avc/vtv6-avc1_5600000=10000-mp4a_131600=20000.m3u8"
         }
@@ -1529,10 +1515,10 @@
       "id": "vtv7-fpt",
       "name": "VTV7 FPT",
       "category": "VTV",
-      "enabled": false,
+      "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://vips-livecdn.fptplay.net/live/media/vtv7/live247-hls-avc/vtv7-avc1_5600000=10000-mp4a_131600=20000.m3u8"
         }
@@ -1542,10 +1528,10 @@
       "id": "vtvprime-1",
       "name": "VTVPrime 1",
       "category": "VTV",
-      "enabled": false,
+      "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://liveh12vng.vtvprime.vn/hls/ONSPORT1/04.m3u8"
         }
@@ -1555,10 +1541,10 @@
       "id": "vtvprime-2",
       "name": "VTVPrime 2",
       "category": "VTV",
-      "enabled": false,
+      "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://liveh12vng.vtvprime.vn/hls/ONSPORT2/04.m3u8"
         }
@@ -1568,10 +1554,10 @@
       "id": "vtvprime-3",
       "name": "VTVPrime 3",
       "category": "VTV",
-      "enabled": false,
+      "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://liveh12vng.vtvprime.vn/hls/ONSPORT3/04.m3u8"
         }
@@ -1581,10 +1567,10 @@
       "id": "vtvprime-4",
       "name": "VTVPrime 4",
       "category": "VTV",
-      "enabled": false,
+      "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://liveh12vng.vtvprime.vn/hls/ONSPORT4/04.m3u8"
         }
@@ -1594,10 +1580,10 @@
       "id": "vtvprime-5",
       "name": "VTVPrime 5",
       "category": "VTV",
-      "enabled": false,
+      "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://liveh12vng.vtvprime.vn/hls/ONSPORT5/04.m3u8"
         }
@@ -1607,10 +1593,10 @@
       "id": "vtvprime-6",
       "name": "VTVPrime 6",
       "category": "VTV",
-      "enabled": false,
+      "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://liveh12vng.vtvprime.vn/hls/ONSPORT6/04.m3u8"
         }
@@ -1620,10 +1606,10 @@
       "id": "vtvprime-7",
       "name": "VTVPrime 7",
       "category": "VTV",
-      "enabled": false,
+      "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://liveh12vng.vtvprime.vn/hls/ONSPORT7/04.m3u8"
         }
@@ -1633,10 +1619,10 @@
       "id": "vtvprime-8",
       "name": "VTVPrime 8",
       "category": "VTV",
-      "enabled": false,
+      "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://liveh12vng.vtvprime.vn/hls/ONSPORT8/04.m3u8"
         }
@@ -1646,10 +1632,10 @@
       "id": "vtvprime-9",
       "name": "VTVPrime 9",
       "category": "VTV",
-      "enabled": false,
+      "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://liveh12vng.vtvprime.vn/hls/ONSPORT9/04.m3u8"
         }
@@ -1659,10 +1645,10 @@
       "id": "vtvprime-10",
       "name": "VTVPrime 10",
       "category": "VTV",
-      "enabled": false,
+      "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://liveh12vng.vtvprime.vn/hls/ONSPORT10/04.m3u8"
         }
@@ -1675,7 +1661,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://live.fptplay53.net/epzsd1/angiang_hls.smil/chunklist.m3u8"
         }
@@ -1688,7 +1674,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://tv.ctvcamau.vn/live/tv/tv.m3u8"
         }
@@ -1701,7 +1687,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://live.fptplay53.net/epzsd1/cantho_hls.smil/chunklist.m3u8"
         }
@@ -1714,7 +1700,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://live.fptplay53.net/epzsd1/cantho02_vhls.smil/chunklist.m3u8"
         }
@@ -1727,7 +1713,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://618b88f69e53b.streamlock.net/THDT/thdttv/playlist.m3u8"
         }
@@ -1740,7 +1726,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://618b88f69e53b.streamlock.net/THDT2/thdttv2/chunklist.m3u8"
         }
@@ -1753,7 +1739,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://truyenhinh.vnptvas.vn/live.m3u8?c=vstv362&q=high&pkg=pkg11.hni"
         }
@@ -1766,7 +1752,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "",
           "url": "https://truyenhinh.vnptvas.vn/live.m3u8?c=vstv361&q=high&pkg=pkg11.hni"
         }
@@ -1779,7 +1765,7 @@
       "enabled": true,
       "sources": [
         {
-          "label": "QVTVgo GitHub",
+          "label": "QVTVgo",
           "quality": "SD",
           "url": "https://truyenhinh.vnptvas.vn/live.m3u8?c=vstv525&q=sd&pkg=pkg12.hni"
         }
@@ -1888,7 +1874,7 @@
         }
       ]
     },
-        {
+    {
       "id": "vov-giao-thong-ho-chi-minh",
       "name": "VOV Giao Thông HCM",
       "category": "VOV",

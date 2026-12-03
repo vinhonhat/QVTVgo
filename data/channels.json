@@ -212,6 +212,11 @@
         {
           "label": "QVTVgo GitHub",
           "quality": "",
+          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv6/master.m3u8"
+        },
+        {
+          "label": "QVTVgo GitHub",
+          "quality": "",
           "url": "https://live.fptplay53.net/live/media/vtv10/live247-hls-avc/index.m3u8"
         }
       ]

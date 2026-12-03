@@ -2,32 +2,6 @@
   "version": "0.5.0-data",
   "channels": [
     {
-      "id": "da-vinci",
-      "name": "Da Vinci",
-      "category": "Tổng hợp",
-      "enabled": true,
-      "sources": [
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://live.fptplay53.net/fnxhd2/davincihd_vhls.smil/chunklist.m3u8"
-        }
-      ]
-    },
-    {
-      "id": "kix",
-      "name": "KiX",
-      "category": "Tổng hợp",
-      "enabled": true,
-      "sources": [
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://live.fptplay53.net/fnxhd2/kixhd_vhls.smil/chunklist.m3u8"
-        }
-      ]
-    },
-    {
       "id": "tvb-viet-nam",
       "name": "TVB VIỆT NAM",
       "category": "Tổng hợp",
@@ -161,11 +135,6 @@
           "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv7/master.m3u8"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://vips-livecdn.fptplay.net/live/media/vtv7/live247-hls-avc/vtv7-avc1_5600000=10000-mp4a_131600=20000.m3u8"
         }
       ]
     },
@@ -689,8 +658,8 @@
       "sources": [
         {
           "label": "QVTVgo",
-          "quality": "",
-          "url": "https://live.fptplay53.net/epzhd1/htvcplus_vhls.smil/chunklist.m3u8"
+          "quality": "HD",
+          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=132"
         }
       ]
     },
@@ -1040,8 +1009,13 @@
       "sources": [
         {
           "label": "QVTVgo",
-          "quality": "",
+          "quality": "HD",
           "url": "http://118.107.85.4:1935/live/smil:DNTV1.smil/playlist.m3u8"
+        },
+        {
+          "label": "QVTVgo GitHub",
+          "quality": "",
+          "url": "https://luuchieu.truyenhinhso.vn/media/live/6910E4E4CB9096DAFF1E917C/index.m3u8"
         }
       ]
     },
@@ -1055,6 +1029,11 @@
           "label": "QVTVgo",
           "quality": "",
           "url": "http://118.107.85.4:1935/live/smil:DNTV2.smil/playlist.m3u8"
+        },
+        {
+          "label": "QVTVgo GitHub",
+          "quality": "",
+          "url": "https://luuchieu.truyenhinhso.vn/media/live/12935D096941E2BA0ABCCF41/index.m3u8"
         }
       ]
     },

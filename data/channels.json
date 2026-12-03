@@ -690,7 +690,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://vpsttt.vietanhtv.top/tv360/tv360.php?id=175"
+          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=175"
         }
       ]
     },
@@ -704,6 +704,11 @@
           "label": "QVTVgo",
           "quality": "",
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=181"
+        },
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://freem3u.xyz/api/live/play.m3u8?id=181"
         }
       ]
     },

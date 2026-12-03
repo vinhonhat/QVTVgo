@@ -113,7 +113,7 @@
     {
       "id": "vtv5-tay-nam-bo",
       "name": "VTV5 Tây Nam Bộ",
-      "category": "Địa phương , VTV",
+      "category": "Địa phương",
       "enabled": true,
       "sources": [
         {
@@ -121,6 +121,9 @@
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5tnb/master.m3u8"
         }
+      ],
+      "alsoIn": [
+        "VTV"
       ]
     },
     {
@@ -134,6 +137,9 @@
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5tn/master.m3u8"
         }
+      ],
+      "alsoIn": [
+        "VTV"
       ]
     },
     {
@@ -1408,19 +1414,6 @@
       ]
     },
     {
-      "id": "th-ninh-binh",
-      "name": "Ninh Bình",
-      "category": "Địa phương",
-      "enabled": true,
-      "sources": [
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://live.mediatech.vn/live/28597f8fd7ea5064d0f84ab00b3699dfd86/playlist.m3u8"
-        }
-      ]
-    },
-    {
       "id": "th-quang-ninh-1",
       "name": "Quảng Ninh 1",
       "category": "Địa phương",
@@ -1502,7 +1495,7 @@
       "id": "vtv6-fpt",
       "name": "VTV6 FPT",
       "category": "VTV",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -1515,7 +1508,7 @@
       "id": "vtv7-fpt",
       "name": "VTV7 FPT",
       "category": "VTV",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -1528,7 +1521,7 @@
       "id": "vtvprime-1",
       "name": "VTVPrime 1",
       "category": "VTV",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -1541,7 +1534,7 @@
       "id": "vtvprime-2",
       "name": "VTVPrime 2",
       "category": "VTV",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -1554,7 +1547,7 @@
       "id": "vtvprime-3",
       "name": "VTVPrime 3",
       "category": "VTV",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -1567,7 +1560,7 @@
       "id": "vtvprime-4",
       "name": "VTVPrime 4",
       "category": "VTV",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -1580,7 +1573,7 @@
       "id": "vtvprime-5",
       "name": "VTVPrime 5",
       "category": "VTV",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -1593,7 +1586,7 @@
       "id": "vtvprime-6",
       "name": "VTVPrime 6",
       "category": "VTV",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -1606,7 +1599,7 @@
       "id": "vtvprime-7",
       "name": "VTVPrime 7",
       "category": "VTV",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -1619,7 +1612,7 @@
       "id": "vtvprime-8",
       "name": "VTVPrime 8",
       "category": "VTV",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -1632,7 +1625,7 @@
       "id": "vtvprime-9",
       "name": "VTVPrime 9",
       "category": "VTV",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -1645,7 +1638,7 @@
       "id": "vtvprime-10",
       "name": "VTVPrime 10",
       "category": "VTV",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",

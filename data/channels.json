@@ -1909,7 +1909,7 @@
     },
     {
       "id": "btv-radio-pt-tp-bac-ninh",
-      "name": "BTV BẮC NINH",
+      "name": "BẮC NINH",
       "category": "Địa phương",
       "enabled": true,
       "sources": [
@@ -1987,7 +1987,7 @@
     },
     {
       "id": "vov-english-24-7",
-      "name": "VOV ENGLISH 24/7",
+      "name": "VOV ENGLISH",
       "category": "VOV",
       "enabled": true,
       "sources": [

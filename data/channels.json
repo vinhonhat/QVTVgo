@@ -1104,7 +1104,7 @@
     },
     {
       "id": "danangtv1-hd",
-      "name": "DaNangTV1 HD",
+      "name": "ĐÀ NẴNG 1",
       "category": "Địa phương",
       "enabled": true,
       "sources": [
@@ -1112,12 +1112,17 @@
           "label": "QVTVgo",
           "quality": "HD",
           "url": "https://live.mediatech.vn/live/285b59a111d76974225a8e3004bfc31a509/playlist.m3u8"
+        },
+        {
+          "label": "QVTVgo GitHub",
+          "quality": "",
+          "url": "http://live-hq.evgcdn.net/live/285b59a111d76974225a8e3004bfc31a509/playlist.m3u8"
         }
       ]
     },
     {
       "id": "danangtv2-hd",
-      "name": "DaNangTV2 HD",
+      "name": "Đà Nẵng 2 HD",
       "category": "Địa phương",
       "enabled": true,
       "sources": [
@@ -1125,6 +1130,11 @@
           "label": "QVTVgo",
           "quality": "HD",
           "url": "https://live.mediatech.vn/live/2859145290d0d7947ef88b6240123b62474/playlist.m3u8"
+        },
+        {
+          "label": "QVTVgo GitHub",
+          "quality": "",
+          "url": "http://live-hq.evgcdn.net/live/2859145290d0d7947ef88b6240123b62474/playlist.m3u8"
         }
       ]
     },
@@ -1255,6 +1265,11 @@
           "label": "QVTVgo",
           "quality": "",
           "url": "https://live.mediatech.vn/live/285f5f227e988ab4445a2138091d3d62e8d/playlist.m3u8"
+        },
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "http://live-hq.evgcdn.net/live/285f5f227e988ab4445a2138091d3d62e8d/chunklist.m3u8"
         }
       ]
     },
@@ -1286,7 +1301,7 @@
     },
     {
       "id": "th-hai-phong-1",
-      "name": "Hải Phòng 1",
+      "name": "Hải Phòng ",
       "category": "Địa phương",
       "enabled": true,
       "sources": [
@@ -1294,6 +1309,11 @@
           "label": "QVTVgo",
           "quality": "",
           "url": "https://live.mediatech.vn/live/285a4c99665fdf84e94956c66bc7dc7eb5d/playlist.m3u8"
+        },
+        {
+          "label": "QVTVgo GitHub",
+          "quality": "",
+          "url": "http://luuchieu.truyenhinhso.vn/media/live/92B1DFD1EC042E0358662585/index.m3u8"
         }
       ]
     },
@@ -1307,6 +1327,11 @@
           "label": "QVTVgo",
           "quality": "",
           "url": "https://live.mediatech.vn/live/28548ca35823d41426d8b3da7ed82bdab13/playlist.m3u8"
+        },
+        {
+          "label": "QVTVgo GitHub",
+          "quality": "",
+          "url": "http://live-hq.evgcdn.net/live/28548ca35823d41426d8b3da7ed82bdab13/chunklist.m3u8"
         }
       ]
     },
@@ -1320,6 +1345,11 @@
           "label": "QVTVgo",
           "quality": "",
           "url": "https://live.mediatech.vn/live/285f5449d7d7d2946e0bd2d54b7e60f25a4/playlist.m3u8"
+        },
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "http://live-hq.evgcdn.net/live/285f5449d7d7d2946e0bd2d54b7e60f25a4/chunklist.m3u8"
         }
       ]
     },
@@ -1424,6 +1454,11 @@
           "label": "QVTVgo",
           "quality": "",
           "url": "https://live.mediatech.vn/live/28595222e707a364251b8724717894baa46/playlist.m3u8"
+        },
+        {
+          "label": "QVTVgo",
+          "quality": "HD",
+          "url": "https://cdn.sonlatv.vn/live/28595222e707a364251b8724717894baa46/chunklist.m3u8"
         }
       ]
     },
@@ -1566,7 +1601,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://truyenhinh.vnptvas.vn/live.m3u8?c=vstv361&q=high&pkg=pkg11.hni"
+          "url": "http://luuchieu.truyenhinhso.vn/media/live/AF157BFA0E9FE004C61AD76E/index.m3u8"
         }
       ]
     },
@@ -1580,6 +1615,19 @@
           "label": "QVTVgo",
           "quality": "SD",
           "url": "https://truyenhinh.vnptvas.vn/live.m3u8?c=vstv525&q=sd&pkg=pkg12.hni"
+        }
+      ]
+    },
+    {
+      "id": "youtv",
+      "name": "YouTV",
+      "category": "Tổng hợp",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=31"
         }
       ]
     }
@@ -1608,6 +1656,11 @@
           "label": "QVTVgo GitHub",
           "quality": "",
           "url": "https://audio-lss.vov.vn/live/vov2.m3u8"
+        },
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://str.vov.gov.vn/vovlive/vov2.sdp_aac/playlist.m3u8"
         }
       ]
     },
@@ -1621,6 +1674,11 @@
           "label": "QVTVgo GitHub",
           "quality": "",
           "url": "https://audio-lss.vov.vn/live/vov3.m3u8"
+        },
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://str.vov.gov.vn/vovlive/vov3.sdp_aac/playlist.m3u8"
         }
       ]
     },
@@ -1673,6 +1731,11 @@
           "label": "QVTVgo GitHub",
           "quality": "",
           "url": "https://play.vovgiaothong.vn/live/gthn/playlist.m3u8"
+        },
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://audio-lss.vov.vn/live/giao_thong_ha_noi.m3u8"
         }
       ]
     },
@@ -1777,6 +1840,136 @@
           "label": "QVTVgo GitHub",
           "quality": "",
           "url": "https://stream.zeno.fm/jxniabwipmhtv"
+        }
+      ]
+    },
+    {
+      "id": "vov4-tay-nguyen",
+      "name": "VOV4 TÂY NGUYÊN",
+      "category": "Tổng hợp",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://str.vov.gov.vn/vovlive/vov4.TayNguyen.sdp_aac/playlist.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "vov5-world",
+      "name": "VOV5 WORLD",
+      "category": "Tổng hợp",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://str.vov.gov.vn/vovlive/vov5.sdp_aac/chunklist.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "vov-giao-thong-duyen-hai",
+      "name": "VOV Giao thông Duyên hải",
+      "category": "Tổng hợp",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://play.vovgiaothong.vn/live/duyenhai2/playlist.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "btv-radio-pt-tp-bac-ninh",
+      "name": "BTV Radio - PT TP. BẮC NINH",
+      "category": "Tổng hợp",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://live.mediatech.vn/live/285acd5e43b501e4c21b0af4e55810625c8/chunklist.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "dnrt-radio-pt-tp-da-nang",
+      "name": "ĐNRT Radio - PT. TP. ĐÀ NẴNG",
+      "category": "Tổng hợp",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://live.mediatech.vn/live/2858a998b1c7fbf4522accd5554588ceae3/chunklist.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "dnnrtv-radio-pt-tp-dong-nai",
+      "name": "ĐNNRTV Radio - PT. TP. ĐỒNG NAI",
+      "category": "Tổng hợp",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "http://sohoa.truyenthanhthongminh.vn/sohoabinhphuoc"
+        }
+      ]
+    },
+    {
+      "id": "qttv-radio-pt-quang-tri-hd",
+      "name": "QTTV Radio - PT. QUẢNG TRỊ HD",
+      "category": "Tổng hợp",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo",
+          "quality": "HD",
+          "url": "http://sohoa.truyenthanhthongminh.vn/quangbinh1"
+        }
+      ]
+    },
+    {
+      "id": "gtv-radio-pt-gia-lai",
+      "name": "GTV Radio - PT. GIA LAI",
+      "category": "Tổng hợp",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "http://14.224.130.186:8000/binhdinh"
+        }
+      ]
+    },
+    {
+      "id": "thvl-audio-pt-vinh-long",
+      "name": "THVL Audio - PT. VĨNH LONG",
+      "category": "Tổng hợp",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "http://sohoa.truyenthanhthongminh.vn/tinhtravinh"
+        }
+      ]
+    },
+    {
+      "id": "vov-english-24-7",
+      "name": "VOV ENGLISH 24/7",
+      "category": "Tổng hợp",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://str.vov.gov.vn/vovlive/vov247vov5English.sdp_aac/playlist.m3u8"
         }
       ]
     }

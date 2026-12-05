@@ -1852,6 +1852,46 @@
       ]
     },
     {
+      "id": "vov-giao-thong-duyen-hai",
+      "name": "VOVGT Duyên hải",
+      "category": "VOV",
+      "logo": "vovgthanoi.png",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://play.vovgiaothong.vn/live/duyenhai2/playlist.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "vov-english-24-7",
+      "name": "VOV ENGLISH",
+      "category": "VOV",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://str.vov.gov.vn/vovlive/vov247vov5English.sdp_aac/playlist.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "vov5-world",
+      "name": "VOV5 WORLD",
+      "category": "VOV",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://str.vov.gov.vn/vovlive/vov5.sdp_aac/chunklist.m3u8"
+        }
+      ]
+    },
+    {
       "id": "vov-fm-87-7",
       "name": "VOV FM 87.7",
       "category": "FM Việt Nam",
@@ -1919,19 +1959,6 @@
       ]
     },
     {
-      "id": "cham-radio",
-      "name": "Chạm Radio",
-      "category": "FM Việt Nam",
-      "enabled": true,
-      "sources": [
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://vnno-ne-2-tf-multi-playlist-zmp3.zmdcdn.me/j20SDlO5EQk/zhls/playback-realtime/audio/59a2ee0ed24b3b15625a/audio.m3u8"
-        }
-      ]
-    },
-    {
       "id": "99-8-radio",
       "name": "99.8 Radio",
       "category": "FM Việt Nam",
@@ -1945,29 +1972,15 @@
       ]
     },
     {
-      "id": "vov5-world",
-      "name": "VOV5 WORLD",
-      "category": "VOV",
+      "id": "cham-radio",
+      "name": "Chạm Radio",
+      "category": "FM Việt Nam",
       "enabled": true,
       "sources": [
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://str.vov.gov.vn/vovlive/vov5.sdp_aac/chunklist.m3u8"
-        }
-      ]
-    },
-    {
-      "id": "vov-giao-thong-duyen-hai",
-      "name": "VOVGT Duyên hải",
-      "category": "VOV",
-      "logo": "vovgthanoi.png",
-      "enabled": true,
-      "sources": [
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://play.vovgiaothong.vn/live/duyenhai2/playlist.m3u8"
+          "url": "https://vnno-ne-2-tf-multi-playlist-zmp3.zmdcdn.me/j20SDlO5EQk/zhls/playback-realtime/audio/59a2ee0ed24b3b15625a/audio.m3u8"
         }
       ]
     },
@@ -2052,19 +2065,6 @@
           "label": "QVTVgo",
           "quality": "",
           "url": "http://sohoa.truyenthanhthongminh.vn/tinhtravinh"
-        }
-      ]
-    },
-    {
-      "id": "vov-english-24-7",
-      "name": "VOV ENGLISH",
-      "category": "VOV",
-      "enabled": true,
-      "sources": [
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://str.vov.gov.vn/vovlive/vov247vov5English.sdp_aac/playlist.m3u8"
         }
       ]
     }

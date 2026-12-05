@@ -2,24 +2,6 @@
   "version": "0.5.0-data",
   "channels": [
     {
-      "id": "tvb-viet-nam",
-      "name": "TVB VIỆT NAM",
-      "category": "Tổng hợp",
-      "enabled": true,
-      "sources": [
-        {
-          "label": "QVTVgo",
-          "quality": "FHD",
-          "url": "https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist1080p.m3u8"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "FHD",
-          "url": "https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbvietnam-tvbanywhereus/playlist.m3u8"
-        }
-      ]
-    },
-    {
       "id": "vtv1",
       "name": "VTV1",
       "category": "VTV",
@@ -1645,6 +1627,24 @@
           "label": "QVTVgo",
           "quality": "SD",
           "url": "https://truyenhinh.vnptvas.vn/live.m3u8?c=vstv525&q=sd&pkg=pkg12.hni"
+        }
+      ]
+    },
+    {
+      "id": "tvb-viet-nam",
+      "name": "TVB VIỆT NAM",
+      "category": "Tổng hợp",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo",
+          "quality": "FHD",
+          "url": "https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist1080p.m3u8"
+        },
+        {
+          "label": "QVTVgo",
+          "quality": "FHD",
+          "url": "https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbvietnam-tvbanywhereus/playlist.m3u8"
         }
       ]
     },

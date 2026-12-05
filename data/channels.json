@@ -86,13 +86,13 @@
       "sources": [
         {
           "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://dethich.pw/vtv5/index.m3u8"
+          "quality": "",
+          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=110"
         },
         {
           "label": "QVTVgo",
-          "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=110"
+          "quality": "HD",
+          "url": "https://dethich.pw/vtv5/index.m3u8"
         }
       ]
     },
@@ -1841,6 +1841,7 @@
       "id": "vov-giao-thong-ho-chi-minh",
       "name": "VOVGT HCM",
       "category": "VOV",
+      "logo": "vovgthanoi.png",
       "enabled": true,
       "sources": [
         {
@@ -1865,7 +1866,7 @@
     },
     {
       "id": "ntv-ninh-binh-radio",
-      "name": "NTV Ninh Bình Radio",
+      "name": "Ninh Bình Radio",
       "category": "Địa phương",
       "logo": "ninhbinh.png",
       "enabled": true,
@@ -1879,9 +1880,8 @@
     },
     {
       "id": "quang-ninh",
-      "name": "Quảng Ninh Radio",
+      "name": "Quảng Ninh",
       "category": "Địa phương",
-      "logo": "quangninh.png",
       "enabled": true,
       "sources": [
         {
@@ -1972,9 +1972,8 @@
     },
     {
       "id": "btv-radio-pt-tp-bac-ninh",
-      "name": "BẮC NINH Radio",
+      "name": "BẮC NINH",
       "category": "Địa phương",
-      "logo": "bacninh.png",
       "enabled": true,
       "sources": [
         {
@@ -2044,6 +2043,7 @@
       "id": "thvl-audio-pt-vinh-long",
       "name": "THVL VĨNH LONG",
       "category": "Địa phương",
+      "logo": "vinhlong1.png",
       "enabled": true,
       "sources": [
         {

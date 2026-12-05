@@ -50,13 +50,13 @@
         },
         {
           "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://dethich.pw/vtv3/index.m3u8"
+          "quality": "SD",
+          "url": "http://125hvt.ddns.net:21585/vtv3/playlist.m3u8"
         },
         {
           "label": "QVTVgo",
-          "quality": "SD",
-          "url": "http://125hvt.ddns.net:21585/vtv3/playlist.m3u8"
+          "quality": "HD",
+          "url": "https://dethich.pw/vtv3/index.m3u8"
         }
       ]
     },
@@ -86,13 +86,13 @@
       "sources": [
         {
           "label": "QVTVgo",
-          "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=110"
+          "quality": "HD",
+          "url": "https://dethich.pw/vtv5/index.m3u8"
         },
         {
           "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://dethich.pw/vtv5/index.m3u8"
+          "quality": "",
+          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=110"
         }
       ]
     },
@@ -1681,6 +1681,19 @@
       "sources": []
     },
     {
+      "id": "dong-nai-tv-3",
+      "name": "Đồng Nai 3",
+      "category": "Tổng hợp",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo",
+          "quality": "HD",
+          "url": "https://dethich.pw/dongnai3/index.m3u8"
+        }
+      ]
+    },
+    {
       "id": "tvb-viet-nam",
       "name": "TVB VIỆT NAM",
       "category": "Tổng hợp",
@@ -1708,110 +1721,6 @@
           "label": "QVTVgo",
           "quality": "",
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=31"
-        }
-      ]
-    },
-    {
-      "id": "outdoor-channel-vietnam",
-      "name": "Outdoor Channel Vietnam",
-      "category": "Tổng hợp",
-      "enabled": true,
-      "sources": [
-        {
-          "label": "QVTVgo",
-          "quality": "FHD",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=216"
-        }
-      ]
-    },
-    {
-      "id": "axn-asia-vietnam",
-      "name": "AXN Asia Vietnam",
-      "category": "Tổng hợp",
-      "enabled": true,
-      "sources": [
-        {
-          "label": "QVTVgo",
-          "quality": "HD",
-          "url": "http://antm.dynu.net:14285/rtp/232.84.1.14:8058"
-        }
-      ]
-    },
-    {
-      "id": "cartoon-network-asia-vietnam",
-      "name": "Cartoon Network Asia Vietnam",
-      "category": "Tổng hợp",
-      "enabled": true,
-      "sources": [
-        {
-          "label": "QVTVgo",
-          "quality": "HD",
-          "url": "http://antm.dynu.net:14285/rtp/232.84.1.16:8070"
-        }
-      ]
-    },
-    {
-      "id": "cbeebies-asia-vietnam",
-      "name": "CBeebies Asia Vietnam",
-      "category": "Tổng hợp",
-      "enabled": true,
-      "sources": [
-        {
-          "label": "QVTVgo",
-          "quality": "HD",
-          "url": "http://antm.dynu.net:14285/rtp/232.84.3.200:11122"
-        }
-      ]
-    },
-    {
-      "id": "cinemaworld-vietnam",
-      "name": "CinemaWorld Vietnam",
-      "category": "Tổng hợp",
-      "enabled": true,
-      "sources": [
-        {
-          "label": "QVTVgo",
-          "quality": "HD",
-          "url": "http://antm.dynu.net:14285/rtp/232.84.1.44:8244"
-        }
-      ]
-    },
-    {
-      "id": "cinemax-asia-vietnam",
-      "name": "Cinemax Asia Vietnam",
-      "category": "Tổng hợp",
-      "enabled": true,
-      "sources": [
-        {
-          "label": "QVTVgo",
-          "quality": "HD",
-          "url": "http://antm.dynu.net:14285/rtp/232.84.1.20:8094"
-        }
-      ]
-    },
-    {
-      "id": "da-vinci-asia-vietnam",
-      "name": "Da Vinci Asia Vietnam",
-      "category": "Tổng hợp",
-      "enabled": true,
-      "sources": [
-        {
-          "label": "QVTVgo",
-          "quality": "FHD",
-          "url": "https://vmttv.dpdns.org/tv360?id=davinci-hd"
-        }
-      ]
-    },
-    {
-      "id": "dong-nai-tv-3",
-      "name": "Đồng Nai 3",
-      "category": "Tổng hợp",
-      "enabled": true,
-      "sources": [
-        {
-          "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://dethich.pw/dongnai3/index.m3u8"
         }
       ]
     }
@@ -1876,6 +1785,11 @@
           "label": "QVTVgo",
           "quality": "",
           "url": "https://audio-lss.vov.vn/live/vov4.m3u8"
+        },
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://str.vov.gov.vn/vovlive/vov4.TayNguyen.sdp_aac/playlist.m3u8"
         }
       ]
     },
@@ -1953,6 +1867,7 @@
       "id": "ntv-ninh-binh-radio",
       "name": "NTV Ninh Bình Radio",
       "category": "Địa phương",
+      "logo": "ninhbinh.png",
       "enabled": true,
       "sources": [
         {
@@ -1964,8 +1879,9 @@
     },
     {
       "id": "quang-ninh",
-      "name": "Quảng Ninh",
+      "name": "Quảng Ninh Radio",
       "category": "Địa phương",
+      "logo": "quangninh.png",
       "enabled": true,
       "sources": [
         {
@@ -2028,19 +1944,6 @@
       ]
     },
     {
-      "id": "vov4-tay-nguyen",
-      "name": "VOV4 TÂY NGUYÊN",
-      "category": "VOV",
-      "enabled": true,
-      "sources": [
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://str.vov.gov.vn/vovlive/vov4.TayNguyen.sdp_aac/playlist.m3u8"
-        }
-      ]
-    },
-    {
       "id": "vov5-world",
       "name": "VOV5 WORLD",
       "category": "VOV",
@@ -2057,6 +1960,7 @@
       "id": "vov-giao-thong-duyen-hai",
       "name": "VOVGT Duyên hải",
       "category": "VOV",
+      "logo": "vovgthanoi.png",
       "enabled": true,
       "sources": [
         {
@@ -2068,8 +1972,9 @@
     },
     {
       "id": "btv-radio-pt-tp-bac-ninh",
-      "name": "BẮC NINH",
+      "name": "BẮC NINH Radio",
       "category": "Địa phương",
+      "logo": "bacninh.png",
       "enabled": true,
       "sources": [
         {
@@ -2083,6 +1988,7 @@
       "id": "dnrt-radio-pt-tp-da-nang",
       "name": "ĐNRT ĐÀ NẴNG",
       "category": "Địa phương",
+      "logo": "danang1.png",
       "enabled": true,
       "sources": [
         {
@@ -2096,6 +2002,7 @@
       "id": "dnnrtv-radio-pt-tp-dong-nai",
       "name": "ĐNNRTV ĐỒNG NAI",
       "category": "Địa phương",
+      "logo": "dongnai1.png",
       "enabled": true,
       "sources": [
         {
@@ -2109,6 +2016,7 @@
       "id": "qttv-radio-pt-quang-tri-hd",
       "name": "QTTV QUẢNG TRỊ",
       "category": "Địa phương",
+      "logo": "quangtri.png",
       "enabled": true,
       "sources": [
         {
@@ -2122,6 +2030,7 @@
       "id": "gtv-radio-pt-gia-lai",
       "name": "GTV GIA LAI",
       "category": "Địa phương",
+      "logo": "gialai.png",
       "enabled": true,
       "sources": [
         {

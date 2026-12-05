@@ -1,1 +1,6 @@
-v
+{
+  "version": "0.5.4",
+  "url": "https://github.com/vinhonhat/QVTVgo/releases/latest/download/QVTVgo-Desktop-0.5.4.exe",
+  "sha256": "",
+  "notes": "QVTVgo Desktop 0.5.4: tự dò cập nhật khi mở, thêm nguồn m3u/json, giao diện gọn hơn."
+}

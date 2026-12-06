@@ -1378,6 +1378,19 @@
       ]
     },
     {
+      "id": "dong-nai-tv-3",
+      "name": "Đồng Nai 3",
+      "category": "Địa phương",
+      "enabled": true,
+      "sources": [
+        {
+          "label": "QVTVgo",
+          "quality": "HD",
+          "url": "https://dethich.pw/dongnai3/index.m3u8"
+        }
+      ]
+    },
+    {
       "id": "th-tay-ninh-1",
       "name": "Tây Ninh 1",
       "category": "Địa phương",
@@ -1940,19 +1953,6 @@
           "label": "QVTVgo",
           "quality": "",
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=31"
-        }
-      ]
-    },
-    {
-      "id": "dong-nai-tv-3",
-      "name": "Đồng Nai 3",
-      "category": "Địa phương",
-      "enabled": true,
-      "sources": [
-        {
-          "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://dethich.pw/dongnai3/index.m3u8"
         }
       ]
     },

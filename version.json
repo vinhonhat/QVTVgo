@@ -1,8 +1,8 @@
 {
-  "versionCode": 65,
-  "versionName": "0.6.5",
-  "apkUrl": "https://github.com/vinhonhat/QVTVgo/releases/download/v0.5.1/QVTVgo-v0.6.5-release.apk",
-  "sha256": "567b5c8073222cdee52587b8432fb99a2f0a188ebc32652dd110eb60a966e106",
-  "notes": "thay đổi cách hiển thị kênh, lọc kênh và cập nhật lại kênh bị lỗi, thêm ảnh cho kênh radio, màu hiện thị kênh đang xem",
+  "versionCode": 66,
+  "versionName": "0.6.6",
+  "apkUrl": "https://github.com/vinhonhat/QVTVgo/releases/download/v0.5.1/QVTVgo-v0.6.6-release.apk",
+  "sha256": "faf48f0cb0585ec3d1805c554c52202014b65a8758e47222f61e6f79bdaf50a7",
+  "notes": "tinh chỉnh cách hiển thị, sửa lỗi pip youtobe, kênh hover màu sáng, bổ sung thêm kênh",
   "force": false
 }

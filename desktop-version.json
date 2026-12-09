@@ -1,7 +1,7 @@
 {
-  "version": "0.6.9",
-  "url": "https://github.com/vinhonhat/QVTVgo/releases/download/v0.5.1/QVTVgo-Desktop-0.5.5.exe",
-  "sha256": "6eb0b90a8d3d3c1d50f2d226bd2674562c402527db399e92ba4558b9dfb2fb82",
-  "notes": "QVTVgo Desktop 0.5.5: tự dò cập nhật khi mở, thêm nguồn m3u/json, giao diện gọn hơn.",
+  "version": "0.6.2",
+  "url": "https://github.com/vinhonhat/QVTVgo/releases/download/v0.5.1/QVTVgo-Desktop-Setup-0.6.2.exe",
+  "sha256": "36ef7d898eb86f82465d85db09321b23271e0ee2989813a0dca6385c85fb5411",
+  "notes": "Thay mới giao diện, điều chỉnh lại khung hình phát, chuyển qua phiên bản cài đặt để mở ứng dụng nhanh hơn.",
   "force": false
 }

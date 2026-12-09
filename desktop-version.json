@@ -1,7 +1,7 @@
 {
-  "version": "0.6.2",
-  "url": "https://github.com/vinhonhat/QVTVgo/releases/download/v0.5.1/QVTVgo-Desktop-Setup-0.6.2.exe",
+  "version": "0.6.6",
+  "url": "https://github.com/vinhonhat/QVTVgo/releases/download/v0.5.1/QVTVgo-Desktop-Setup-0.6.6.exe",
   "sha256": "36ef7d898eb86f82465d85db09321b23271e0ee2989813a0dca6385c85fb5411",
-  "notes": "Thay mới giao diện, điều chỉnh lại khung hình phát, chuyển qua phiên bản cài đặt để mở ứng dụng nhanh hơn.",
+  "notes": "Thay mới giao diện (ô kênh đang xem viền vàng nền cam, giao diện trong suốt, nút tìm kiếm kính lúp, menu Trợ giúp, icon mới), khung phát lấp đầy chiều ngang, chuyển sang bộ cài đặt, logo kênh có sẵn trong app nên mở và hiện kênh nhanh hơn dù mạng chậm. Bấm vào logo để tải lại danh sách.",
   "force": false
 }

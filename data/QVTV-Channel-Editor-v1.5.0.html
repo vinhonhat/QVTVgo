@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>QVTV Channel Editor v1.4.2</title>
+<title>QVTV Channel Editor v1.5.0</title>
 <style>
 :root{--bg:#f4f5f7;--card:#fff;--ink:#1c2230;--mut:#6a7385;--line:#dde1e8;--acc:#1f6feb;--acc2:#e8f0fe;--bad:#c62828;--badbg:#fdecea;--warn:#8a5a00;--warnbg:#fff4d6;--ok:#1b7f3b;--okbg:#e3f4e8;--fresh:#e4f7ee;--freshline:#1fa463}
 @media (prefers-color-scheme:dark){:root{--bg:#12151c;--card:#1a1f2b;--ink:#e6e9f0;--mut:#98a2b6;--line:#2c3446;--acc:#5b9bff;--acc2:#1e2c47;--bad:#ff8a80;--badbg:#3a1f22;--warn:#ffcc66;--warnbg:#3a2f14;--ok:#6fdc8c;--okbg:#183223;--fresh:#14352a;--freshline:#34c27f}}
@@ -88,13 +88,22 @@ label.inl{display:inline-flex;gap:4px;align-items:center}
 .sumline b{font-weight:600}
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#222;color:#fff;padding:8px 14px;border-radius:8px;opacity:0;transition:.25s;pointer-events:none;z-index:30}
 .toast.on{opacity:1}
+.orow{position:relative;display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:5px 8px;margin:3px 0;user-select:none;-webkit-user-select:none}
+.orow.off{opacity:.55}
+.orow.drag{z-index:5;box-shadow:0 6px 18px rgba(0,0,0,.35);border-color:var(--acc);background:var(--acc2)}
+.orow.flash{outline:3px solid var(--acc)}
+.orow .grip{cursor:grab;touch-action:none;font-size:20px;line-height:1;padding:4px 9px;color:var(--mut);border-radius:6px}
+.orow .grip:hover,.orow.drag .grip{background:var(--acc2);color:var(--acc);cursor:grabbing}
+.orow .pos{width:52px;text-align:right}
+.orow .nm3{flex:1;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#ordList{position:relative;max-height:62vh;overflow:auto;padding:2px;border:1px solid var(--line);border-radius:8px}
 @media (max-width:820px){.layout{grid-template-columns:1fr}aside{position:static;max-height:none}.tools{top:var(--hh,70px)}}
 </style>
 </head>
 <body>
 <header>
-  <h1>QVTV Channel Editor <span class="bd warn" id="ver">v1.4.2</span> <span class="status" id="fileinfo"></span></h1>
-  <!-- Lịch sử: v1.0.0 bản đầu · v1.1.0 ô "Hiện thêm ở nhóm" (alsoIn) · v1.2.0 nhập nhiều M3U + kiểm tra link · v1.3.0 menu TV/Radio bên trái, thanh tìm kiếm cố định, chọn nhiều + thao tác hàng loạt, Hoàn tác/Làm lại, Tạo mới, so sánh M3U với file chính, đánh dấu màu mục mới từ M3U · v1.4.1 ô sửa tên file logo (trường logo chỉ ghi khi khác mặc định) · v1.4.2 nút ⇄ chuyển link / gộp kênh (thêm hoặc thay link) · v1.4.0 so khớp tên theo từ khóa đầu (bỏ tiền tố đài kiểu "ĐNRT1 - TH TP."), gợi ý kênh giống + chọn kênh để gộp link, nút icon mở link logo, tự kiểm tra sống/chết sau khi nhập M3U (cột "Sống?" + lọc), lọc theo độ giống, xem kênh mới thêm giống kênh nào và gộp lại -->
+  <h1>QVTV Channel Editor <span class="bd warn" id="ver">v1.5.0</span> <span class="status" id="fileinfo"></span></h1>
+  <!-- Lịch sử: v1.5.0 cửa sổ "Kéo thả sắp xếp" (núm ⠿ kéo lên/xuống, gõ số thứ tự, lên đầu/xuống cuối) + đề xuất kênh tên giống nhau ngay trong danh sách chính (nút Gộp…, Không trùng, lọc) · v1.0.0 bản đầu · v1.1.0 ô "Hiện thêm ở nhóm" (alsoIn) · v1.2.0 nhập nhiều M3U + kiểm tra link · v1.3.0 menu TV/Radio bên trái, thanh tìm kiếm cố định, chọn nhiều + thao tác hàng loạt, Hoàn tác/Làm lại, Tạo mới, so sánh M3U với file chính, đánh dấu màu mục mới từ M3U · v1.4.1 ô sửa tên file logo (trường logo chỉ ghi khi khác mặc định) · v1.4.2 nút ⇄ chuyển link / gộp kênh (thêm hoặc thay link) · v1.4.0 so khớp tên theo từ khóa đầu (bỏ tiền tố đài kiểu "ĐNRT1 - TH TP."), gợi ý kênh giống + chọn kênh để gộp link, nút icon mở link logo, tự kiểm tra sống/chết sau khi nhập M3U (cột "Sống?" + lọc), lọc theo độ giống, xem kênh mới thêm giống kênh nào và gộp lại -->
   <div class="bar">
     <label class="btn">Mở channels.json<input type="file" id="file" accept=".json,application/json" hidden></label>
     <button id="btnGit">Tải từ GitHub</button>
@@ -123,9 +132,12 @@ label.inl{display:inline-flex;gap:4px;align-items:center}
     <div id="chips"></div>
     <div class="side-h">Lọc</div>
     <label class="inl status" style="display:flex"><input type="checkbox" id="onlyDead"> Chỉ kênh chết</label>
+    <label class="inl status" style="display:flex"><input type="checkbox" id="onlySim"> Chỉ kênh tên giống nhau <span id="nSim"></span></label>
+    <button class="sm" id="btnResetIgn" style="margin-top:4px" title="Hiện lại các đề xuất đã bấm “Không trùng”">Hiện lại đề xuất đã bỏ qua</button>
     <label class="inl status" style="display:flex"><input type="checkbox" id="onlyFresh"> Chỉ mục mới từ M3U <span id="nFresh"></span></label>
     <button class="sm" id="btnClearFresh" style="margin-top:4px">Bỏ đánh dấu “mới”</button>
     <div class="side-h">Sắp xếp</div>
+    <button class="sm pri" id="btnOrder" style="width:100%;margin-bottom:4px" title="Chỉ hiện tên kênh, giữ núm ⠿ để kéo lên/xuống">⠿ Kéo thả đổi thứ tự</button>
     <button class="sm" id="btnSortCat" style="width:100%;margin-bottom:4px">Theo thứ tự nhóm</button>
     <button class="sm" id="btnSortName" style="width:100%">A→Z trong từng nhóm</button>
   </aside>
@@ -227,6 +239,12 @@ label.inl{display:inline-flex;gap:4px;align-items:center}
   <label class="inl status" style="display:flex;margin-top:6px"><input type="checkbox" id="mvDelSrc" checked> Xóa kênh nguồn nếu không còn link</label>
   <div class="bar" style="margin-top:8px"><button class="pri" id="mvOk">Chuyển</button><button data-close>Đóng</button></div></div></div>
 
+<div class="modal" id="mOrd"><div class="box"><h2 id="ordTitle">Sắp xếp thứ tự</h2>
+  <div class="flt"><label class="inl">Nhóm: <select id="ordCat"></select></label>
+    <span class="status">Giữ núm ⠿ rồi kéo lên/xuống (kéo sát mép trên/dưới để cuộn). Kênh ở xa: gõ số thứ tự mới rồi Enter, hoặc bấm ⤒ ⤓. Chọn một nhóm để chỉ sắp xếp trong nhóm đó.</span></div>
+  <div id="ordList"></div>
+  <div class="bar" style="margin-top:8px"><button class="pri" id="ordDone">Xong</button><span class="status">Thay đổi được lưu ngay khi thả; có thể Hoàn tác.</span></div></div></div>
+
 <datalist id="catlist"></datalist>
 <div class="toast" id="toast"></div>
 
@@ -316,7 +334,7 @@ function snapNow(){
 }
 function flushSnap(){if(snapTimer){clearTimeout(snapTimer);snapTimer=null}snapNow()}
 function updUndo(){$("#btnUndo").disabled=!(hpos>0);$("#btnRedo").disabled=!(hpos<hist.length-1)}
-function restore(msg){data=JSON.parse(hist[hpos]);sel.clear();lastSel=-1;dirty=true;render();updUndo();toast(msg)}
+function restore(msg){data=JSON.parse(hist[hpos]);sel.clear();lastSel=-1;dirty=true;render();updUndo();if($("#mOrd").classList.contains("on"))ordLoad();toast(msg)}
 function undo(){flushSnap();if(hpos>0){hpos--;restore("Đã hoàn tác")}}
 function redo(){flushSnap();if(hpos<hist.length-1){hpos++;restore("Đã làm lại")}}
 $("#btnUndo").onclick=undo;$("#btnRedo").onclick=redo;
@@ -367,7 +385,7 @@ $("#btnBlank").onclick=blank;
 function arr(){return data[tab]}
 document.querySelectorAll(".mi.top").forEach(function(b){b.onclick=function(){tab=b.dataset.t;catFilter="";sel.clear();lastSel=-1;render()}});
 $("#q").addEventListener("input",renderList);
-["onlyDead","onlyFresh"].forEach(function(id){$("#"+id).addEventListener("change",renderList)});
+["onlyDead","onlyFresh","onlySim"].forEach(function(id){$("#"+id).addEventListener("change",renderList)});
 $("#btnClearFresh").onclick=function(){fresh.clear();simNote={};renderList();toast("Đã bỏ đánh dấu “mới”")};
 $("#btnAdd").onclick=function(){
   var cat=catFilter||(tab==="radio"?"VOV":"Tổng hợp");
@@ -403,10 +421,31 @@ function issues(){
   })});
   return out;
 }
+/* de xuat kenh ten giong nhau (ca TV lan Radio); "Khong trung" luu lai de khong de xuat nua */
+var simMap=new Map(),ignSim={};
+try{ignSim=JSON.parse(localStorage.getItem("qvtv_ign_sim")||"{}")}catch(e){ignSim={}}
+function saveIgn(){try{localStorage.setItem("qvtv_ign_sim",JSON.stringify(ignSim))}catch(e){}}
+function pairKey(a,b){return [a.id,b.id].sort().join("|")}
+function buildSim(){
+  simMap=new Map();var pool=[];
+  ["channels","radio"].forEach(function(t){data[t].forEach(function(c){pool.push({c:c,tab:t,ks:nameKeys(c.name)})})});
+  pool.forEach(function(a){
+    var r=[];
+    pool.forEach(function(b){
+      if(a===b||ignSim[pairKey(a.c,b.c)])return;
+      var best=0;a.ks.forEach(function(k1){b.ks.forEach(function(k2){var x=simScore(k1,k2);if(x>best)best=x})});
+      if(best>=55)r.push({c:b.c,tab:b.tab,score:best});
+    });
+    r.sort(function(x,y){return y.score-x.score||String(x.c.name).localeCompare(String(y.c.name),"vi")});
+    simMap.set(a.c,r.slice(0,4));
+  });
+}
+$("#btnResetIgn").onclick=function(){ignSim={};saveIgn();if(data)renderList();toast("Đã hiện lại các đề xuất đã bỏ qua")};
 function hasFresh(c){return c.sources.some(function(s){return fresh.has((s.url||"").trim())})}
 function renderList(){
   var q=$("#q").value.trim().toLowerCase(),L=$("#list");L.innerHTML="";
   var iss=issues(),counts={bad:0,warn:0},list=arr();
+  buildSim();$("#nSim").textContent="("+list.filter(function(c){return(simMap.get(c)||[]).length}).length+")";
   list.forEach(function(c){(iss[c.__k]||[]).forEach(function(x){counts[x.t]++})});
   var s=$("#sum");s.innerHTML="";
   if(counts.bad||counts.warn){
@@ -419,13 +458,14 @@ function renderList(){
     if(catFilter&&c.category!==catFilter&&!(c.alsoIn&&c.alsoIn.indexOf(catFilter)>=0))return;
     if($("#onlyDead").checked&&!channelDead(c))return;
     if($("#onlyFresh").checked&&!hasFresh(c))return;
+    if($("#onlySim").checked&&!(simMap.get(c)||[]).length)return;
     if(q){var hay=(c.name+" "+c.id+" "+c.category+(/[\/.:]/.test(q)?" "+c.sources.map(function(x){return x.url}).join(" "):"")).toLowerCase();if(hay.indexOf(q)<0)return}
     vis.push(c);L.appendChild(card(c,i,iss[c.__k]||[]));
   });
   if(!L.children.length)L.appendChild(h("div",{class:"empty"},list.length?"Không có kênh nào khớp bộ lọc.":"Danh sách trống. Bấm “+ Thêm kênh” hoặc “Nhập M3U…”."));
   updateBulk();paintDots();
 }
-function jump(i){catFilter="";$("#q").value="";$("#onlyDead").checked=false;$("#onlyFresh").checked=false;render();var e=document.querySelector('.ch[data-i="'+i+'"]');if(e){e.scrollIntoView({block:"center"});e.classList.add("flash");setTimeout(function(){e.classList.remove("flash")},1500)}}
+function jump(i){catFilter="";$("#q").value="";$("#onlyDead").checked=false;$("#onlyFresh").checked=false;$("#onlySim").checked=false;render();var e=document.querySelector('.ch[data-i="'+i+'"]');if(e){e.scrollIntoView({block:"center"});e.classList.add("flash");setTimeout(function(){e.classList.remove("flash")},1500)}}
 function field(c,key,cls,ph,extra){var i=h("input",{class:cls,value:c[key]||"",placeholder:ph});if(extra)for(var k in extra)i.setAttribute(k,extra[k]);i.addEventListener("input",function(){c[key]=i.value;stash();if(key==="name"){var lg=i.closest(".ch").querySelector(".logo input");if(lg&&!c.logo)lg.value=logoDef(c)}});return i}
 function alsoField(c){
   var i=h("input",{class:"also",value:(c.alsoIn||[]).join(", "),placeholder:"Hiện thêm ở nhóm…",title:"Nhóm phụ: kênh vẫn nằm ở nhóm chính khi xem Tất cả, nhưng cũng hiện khi chọn các nhóm này. Cách nhau bằng dấu phẩy."});
@@ -474,6 +514,12 @@ function card(c,i,bad){
   if(nf)head.appendChild(h("span",{class:"bd fresh"},nf===c.sources.length?"Kênh mới từ M3U":"+"+nf+" link mới từ M3U"));
   var sn=simNote[tab+":"+c.id];
   if(nf&&sn&&sn.length)head.appendChild(h("span",{class:"bd warn",title:"Tên gần giống các kênh đã có — kiểm tra xem có nên gộp link (dùng Nhập M3U… > Chỉ kênh mới đã thêm)"},"Giống: "+sn.slice(0,3).join(", ")));
+  var sm=simMap.get(c)||[];
+  if(sm.length){
+    head.appendChild(h("span",{class:"bd warn",title:"Tên giống các kênh này — có thể là cùng một kênh, nên gộp link"},"Tên giống: "+sm.slice(0,3).map(function(x){return x.c.name.trim()+(x.tab!==tab?" ("+(x.tab==="radio"?"Radio":"Tivi")+")":"")}).join(" · ")));
+    head.appendChild(h("button",{class:"sm",title:"Gộp link của kênh này vào kênh giống nhất",onclick:function(){openMove(c,-1,sm[0])}},"Gộp…"));
+    head.appendChild(h("button",{class:"sm",title:"Không phải trùng — đừng đề xuất nữa",onclick:function(){sm.forEach(function(x){ignSim[pairKey(c,x.c)]=1});saveIgn();renderList()}},"Không trùng"));
+  }
   var el=h("div",{class:"ch"+(c.enabled===false?" off":"")+(sel.has(c)?" sel":"")+(nf?" hasfresh":""),"data-i":String(i)},head,logo);
   el.__c=c;
   c.sources.forEach(function(s,j){
@@ -500,12 +546,13 @@ function dup(i){var a=arr(),c=JSON.parse(JSON.stringify(a[i]));c.id=c.id+"-copy"
 /* ---------- chuyen link sang kenh khac (them hoac thay) ---------- */
 var mv=null;
 function shortUrl(u){return String(u||"(trống)").replace(/^https?:\/\//,"").slice(0,60)}
-function openMove(c,j){
+function openMove(c,j,pre){
   if(!c.sources.length){toast("Kênh này chưa có link để chuyển");return}
   mv={c:c,j:j,t:tab,tg:null};
   $("#mvInfo").textContent=j<0?("Chuyển tất cả "+c.sources.length+" link của “"+c.name+"”"):("Chuyển link "+(j+1)+" của “"+c.name+"”: "+shortUrl(c.sources[j].url));
   $("#mvQ").value="";$("#mvTarget").hidden=true;$("#mvModeAdd").checked=true;$("#mvDelSrc").checked=true;
   mvRender();$("#mMove").classList.add("on");$("#mvQ").focus();
+  if(pre)mvPick({c:pre.c,tab:pre.tab});
 }
 function mvRender(){
   var T=$("#mvList");T.innerHTML="";if(!mv)return;
@@ -796,6 +843,90 @@ $("#m3uCheckF").onclick=function(){
   var urls=uniq(impFiltered().slice(0,impShow).map(function(r){return r.it.url})),b=$("#m3uCheckF");if(!urls.length)return;b.disabled=true;
   runChecks(urls,function(d,t){b.textContent="Đang kiểm tra "+d+"/"+t;if(d%5===0)paintDots()},function(){b.disabled=false;b.textContent="Kiểm tra link đang lọc";impRender();$("#m3uMsg").textContent=summ(urls)});
 };
+
+/* ---------- keo tha sap xep thu tu kenh ---------- */
+var ord={list:[],slots:[]},drag=null;
+$("#btnOrder").onclick=function(){
+  if(!data)return;
+  var sl=$("#ordCat");sl.innerHTML="";sl.appendChild(h("option",{value:""},"Tất cả nhóm"));
+  cats().forEach(function(c){sl.appendChild(h("option",{value:c},c))});
+  sl.value=catFilter;if(sl.value!==catFilter)sl.value="";
+  $("#ordTitle").textContent="Sắp xếp thứ tự — "+(tab==="radio"?"Radio":"Tivi");
+  ordLoad();$("#mOrd").classList.add("on");
+};
+$("#ordCat").addEventListener("change",ordLoad);
+$("#ordDone").onclick=function(){ordStop();$("#mOrd").classList.remove("on");render();toast("Đã lưu thứ tự — bấm Hoàn tác nếu nhầm")};
+function ordLoad(){
+  ordStop();var g=$("#ordCat").value;ord.list=[];ord.slots=[];
+  arr().forEach(function(c,i){if(!g||c.category===g){ord.list.push(c);ord.slots.push(i)}});
+  ordPaint();
+}
+/* kenh dang hien chiem cac vi tri (slot) cu trong mang day du; sap xep xong thi gan lai vao dung cac slot do */
+function ordCommit(nl){ord.list=nl;var a=arr().slice();nl.forEach(function(c,k){a[ord.slots[k]]=c});data[tab]=a;stash()}
+function ordPaint(){
+  var L=$("#ordList");L.innerHTML="";
+  ord.list.forEach(function(c,k){L.appendChild(ordRow(c,k))});
+  if(!ord.list.length)L.appendChild(h("div",{class:"status",style:"padding:12px"},"Không có kênh nào."));
+}
+function ordRow(c,k){
+  var num=h("input",{class:"pos",value:String(k+1),title:"Gõ số thứ tự muốn chuyển tới rồi Enter"});
+  num.addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();ordGo(c,parseInt(num.value,10))}});
+  num.addEventListener("blur",function(){var v=parseInt(num.value,10);if(v)ordGo(c,v);else num.value=String(ord.list.indexOf(c)+1)});
+  var row=h("div",{class:"orow"+(c.enabled===false?" off":"")},
+    h("span",{class:"grip",title:"Giữ và kéo để đổi vị trí"},"⠿"),num,
+    h("span",{class:"nm3",title:c.name},c.name.trim()||"(không tên)"),
+    h("span",{class:"status"},c.category),
+    h("button",{class:"sm",title:"Lên đầu danh sách",onclick:function(){ordGo(c,1)}},"⤒"),
+    h("button",{class:"sm",title:"Xuống cuối danh sách",onclick:function(){ordGo(c,ord.list.length)}},"⤓"));
+  row.__c=c;
+  row.querySelector(".grip").addEventListener("pointerdown",function(e){ordDown(e,row)});
+  return row;
+}
+function ordGo(c,pos){
+  var i=ord.list.indexOf(c);if(i<0||!pos)return;
+  pos=Math.max(1,Math.min(ord.list.length,pos))-1;if(pos===i)return;
+  var nl=ord.list.slice();nl.splice(i,1);nl.splice(pos,0,c);ordCommit(nl);ordPaint();
+  var r=$("#ordList").children[pos];if(r){r.scrollIntoView({block:"nearest"});r.classList.add("flash");setTimeout(function(){r.classList.remove("flash")},1200)}
+}
+function ordDown(e,row){
+  if(e.button!==undefined&&e.button!==0)return;
+  e.preventDefault();ordStop();
+  var L=$("#ordList"),lr=L.getBoundingClientRect(),py=e.clientY-lr.top+L.scrollTop;
+  drag={row:row,L:L,grab:py-row.offsetTop,y:e.clientY,h:row.offsetHeight,timer:setInterval(ordTick,16)};
+  row.classList.add("drag");
+  document.addEventListener("pointermove",ordMove);document.addEventListener("pointerup",ordUp);document.addEventListener("pointercancel",ordUp);
+  ordPos();
+}
+function ordMove(e){if(!drag)return;e.preventDefault();drag.y=e.clientY;ordPos()}
+/* hang dang keo bam theo con tro; cac hang khac duoc doi cho (khong go hang dang keo ra khoi DOM) */
+function ordPos(){
+  var d=drag;if(!d)return;
+  var L=d.L,lr=L.getBoundingClientRect(),py=d.y-lr.top+L.scrollTop,row=d.row,top=py-d.grab,center=top+d.h/2,moved=true,guard=0;
+  while(moved&&guard++<200){
+    moved=false;
+    var p=row.previousElementSibling,n=row.nextElementSibling;
+    if(p&&center<p.offsetTop+p.offsetHeight/2){L.insertBefore(p,row.nextSibling);moved=true}
+    else if(n&&center>n.offsetTop+n.offsetHeight/2){L.insertBefore(n,row);moved=true}
+  }
+  row.style.transform="translateY("+(top-row.offsetTop)+"px)";
+}
+function ordTick(){
+  var d=drag;if(!d)return;
+  var lr=d.L.getBoundingClientRect(),sp=0,edge=40;
+  if(d.y<lr.top+edge)sp=-Math.ceil((lr.top+edge-d.y)/4);
+  else if(d.y>lr.bottom-edge)sp=Math.ceil((d.y-(lr.bottom-edge))/4);
+  if(sp){d.L.scrollTop+=sp;ordPos()}
+}
+function ordUp(){
+  var d=drag;if(!d)return;
+  ordStop();d.row.style.transform="";d.row.classList.remove("drag");
+  var nl=Array.prototype.map.call(d.L.children,function(r){return r.__c}).filter(Boolean);
+  if(nl.length===ord.list.length&&nl.some(function(c,k){return c!==ord.list[k]})){ordCommit(nl);ordPaint()}
+}
+function ordStop(){
+  if(drag){clearInterval(drag.timer);drag=null}
+  document.removeEventListener("pointermove",ordMove);document.removeEventListener("pointerup",ordUp);document.removeEventListener("pointercancel",ordUp);
+}
 
 /* ---------- ban nhap cu ---------- */
 try{var d=localStorage.getItem("qvtv_editor_draft");if(d){var b=h("button",{class:"sm",onclick:function(){try{load(JSON.parse(d),"bản nháp");dirty=true}catch(e){}}},"Khôi phục bản nháp gần nhất");$("#btnBlank").parentNode.appendChild(document.createTextNode(" "));$("#btnBlank").parentNode.appendChild(b)}}catch(e){}

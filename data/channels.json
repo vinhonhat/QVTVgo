@@ -856,13 +856,8 @@
       "id": "hanoitv1-hd",
       "name": "Hà Nội TV1 HD",
       "category": "Địa phương",
-      "enabled": true,
+      "enabled": false,
       "sources": [
-        {
-          "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://liveh34.vtvprime.vn/hls/HANOI1TV/index.m3u8"
-        },
         {
           "label": "QVTVgo",
           "quality": "",
@@ -892,7 +887,7 @@
       "id": "th-cao-bang",
       "name": "Cao Bằng",
       "category": "Địa phương",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -1425,13 +1420,8 @@
       "id": "th-ong-nai-1",
       "name": "Đồng Nai 1",
       "category": "Địa phương",
-      "enabled": true,
+      "enabled": false,
       "sources": [
-        {
-          "label": "QVTVgo",
-          "quality": "HD",
-          "url": "http://118.107.85.4:1935/live/smil:DNTV1.smil/playlist.m3u8"
-        },
         {
           "label": "QVTVgo",
           "quality": "",
@@ -1546,13 +1536,8 @@
       "id": "th-vinh-long-2",
       "name": "Vĩnh Long 2",
       "category": "Địa phương",
-      "enabled": true,
+      "enabled": false,
       "sources": [
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=26"
-        },
         {
           "label": "QVTVgo",
           "quality": "",
@@ -1564,13 +1549,8 @@
       "id": "th-vinh-long-3",
       "name": "Vĩnh Long 3",
       "category": "Địa phương",
-      "enabled": true,
+      "enabled": false,
       "sources": [
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=219"
-        },
         {
           "label": "QVTVgo",
           "quality": "",
@@ -1582,13 +1562,8 @@
       "id": "th-vinh-long-4",
       "name": "Vĩnh Long 4",
       "category": "Địa phương",
-      "enabled": true,
+      "enabled": false,
       "sources": [
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=220"
-        },
         {
           "label": "QVTVgo",
           "quality": "",
@@ -1600,13 +1575,8 @@
       "id": "th-vinh-long-5",
       "name": "Vĩnh Long 5",
       "category": "Địa phương",
-      "enabled": true,
+      "enabled": false,
       "sources": [
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=91"
-        },
         {
           "label": "QVTVgo",
           "quality": "",
@@ -1636,13 +1606,8 @@
       "id": "an-giang-2",
       "name": "An Giang 2",
       "category": "Địa phương",
-      "enabled": true,
+      "enabled": false,
       "sources": [
-        {
-          "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://tv.angiangtv.vn/live/kgtv2/kgtv2.m3u8"
-        },
         {
           "label": "QVTVgo",
           "quality": "",
@@ -1654,13 +1619,8 @@
       "id": "th-an-giang-3",
       "name": "An Giang 3",
       "category": "Địa phương",
-      "enabled": true,
+      "enabled": false,
       "sources": [
-        {
-          "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://tv.angiangtv.vn/live/kgtv1/kgtv1.m3u8"
-        },
         {
           "label": "QVTVgo",
           "quality": "",
@@ -1744,7 +1704,7 @@
       "id": "on-vie-giai-tri",
       "name": "ON Vie Giải Trí",
       "category": "Giải trí",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -1757,7 +1717,7 @@
       "id": "on-phim-viet",
       "name": "ON Phim Việt",
       "category": "Giải trí",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -1770,7 +1730,7 @@
       "id": "on-movies",
       "name": "ON Movies",
       "category": "Giải trí",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -1783,7 +1743,7 @@
       "id": "on-e-channel",
       "name": "ON E Channel",
       "category": "Giải trí",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -1796,7 +1756,7 @@
       "id": "on-o2tv",
       "name": "ON O2TV",
       "category": "Giải trí",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -1809,7 +1769,7 @@
       "id": "on-bibi",
       "name": "ON BiBi",
       "category": "Giải trí",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -1822,7 +1782,7 @@
       "id": "on-info-tv",
       "name": "ON Info TV",
       "category": "Giải trí",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -1835,7 +1795,7 @@
       "id": "on-cine",
       "name": "ON Cine",
       "category": "Giải trí",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -1848,7 +1808,7 @@
       "id": "on-style-tv",
       "name": "ON Style TV",
       "category": "Giải trí",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -1861,7 +1821,7 @@
       "id": "on-music",
       "name": "ON Music",
       "category": "Giải trí",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -1874,7 +1834,7 @@
       "id": "on-trending-tv",
       "name": "ON Trending TV",
       "category": "Giải trí",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -1887,7 +1847,7 @@
       "id": "on-vie-dramas",
       "name": "ON Vie DRAMAS",
       "category": "Giải trí",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -1900,7 +1860,7 @@
       "id": "on-vfamily",
       "name": "ON VFamily",
       "category": "Giải trí",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -1913,7 +1873,7 @@
       "id": "on-kids",
       "name": "ON Kids",
       "category": "Giải trí",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -1926,7 +1886,7 @@
       "id": "on-life",
       "name": "ON Life",
       "category": "Giải trí",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -1939,7 +1899,7 @@
       "id": "tvb-viet-nam",
       "name": "TVB VIỆT NAM",
       "category": "Tổng hợp",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -1952,7 +1912,7 @@
       "id": "youtv",
       "name": "YouTV",
       "category": "Tổng hợp",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -1965,7 +1925,7 @@
       "id": "on-golf",
       "name": "ON Golf",
       "category": "Tổng hợp",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -1986,11 +1946,6 @@
           "label": "QVTVgo",
           "quality": "",
           "url": "https://str.vov.gov.vn/vovlive/vov1vov5Vietnamese.sdp_aac/playlist.m3u8"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://tg030gr4nhct1gwzdrcbqgrhdqmmbqi1g153ppt3zgmusp75nh7uq.100ycdn.com/audio-lss.vov.vn/live/vov1.m3u8"
         }
       ]
     },
@@ -2004,16 +1959,6 @@
           "label": "QVTVgo",
           "quality": "",
           "url": "https://audio-lss.vov.vn/live/vov2.m3u8"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://str.vov.gov.vn/vovlive/vov2.sdp_aac/playlist.m3u8"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://tg030gr4nhct1gwzdrcbqgrhdqmmbqi1g153ppt3zgmusp75nh7uq.100ycdn.com/audio-lss.vov.vn/live/vov2.m3u8"
         }
       ]
     },
@@ -2027,16 +1972,6 @@
           "label": "QVTVgo",
           "quality": "",
           "url": "https://audio-lss.vov.vn/live/vov3.m3u8"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://str.vov.gov.vn/vovlive/vov3.sdp_aac/playlist.m3u8"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://tg030gr4nhct1gwzdrcbqgrhdqmmbqi1g153ppt3zgmusp75nh7uq.100ycdn.com/audio-lss.vov.vn/live/vov3.m3u8"
         }
       ]
     },
@@ -2089,11 +2024,6 @@
           "label": "QVTVgo",
           "quality": "",
           "url": "https://play.vovgiaothong.vn/live/gthn/playlist.m3u8"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://audio-lss.vov.vn/live/giao_thong_ha_noi.m3u8"
         }
       ]
     },
@@ -2101,7 +2031,7 @@
       "id": "vov-giao-thong-ho-chi-minh",
       "name": "VOVGT HCM",
       "category": "VOV",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -2114,12 +2044,12 @@
       "id": "vov-fm-87-7",
       "name": "VOV FM 87.7",
       "category": "FM Việt Nam",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://strm.voh.com.vn/radio/channel5/playlist.m3u8"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -2127,7 +2057,7 @@
       "id": "ntv-ninh-binh-radio",
       "name": "NTV Ninh Bình Radio",
       "category": "Địa phương",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -2140,7 +2070,7 @@
       "id": "quang-ninh",
       "name": "Quảng Ninh",
       "category": "Địa phương",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -2163,7 +2093,7 @@
       "id": "sai-gon",
       "name": "Sài Gòn",
       "category": "FM Việt Nam",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -2176,7 +2106,7 @@
       "id": "cong-ong-ha-noi",
       "name": "Cộng Đồng Hà Nội",
       "category": "FM Việt Nam",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -2189,7 +2119,7 @@
       "id": "cham-radio",
       "name": "Chạm Radio",
       "category": "FM Việt Nam",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -2202,7 +2132,7 @@
       "id": "99-8-radio",
       "name": "99.8 Radio",
       "category": "FM Việt Nam",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -2215,7 +2145,7 @@
       "id": "vov4-tay-nguyen",
       "name": "VOV4 TÂY NGUYÊN",
       "category": "VOV",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -2228,7 +2158,7 @@
       "id": "vov5-world",
       "name": "VOV5 WORLD",
       "category": "VOV",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -2241,7 +2171,7 @@
       "id": "vov-giao-thong-duyen-hai",
       "name": "VOVGT Duyên hải",
       "category": "VOV",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -2254,7 +2184,7 @@
       "id": "btv-radio-pt-tp-bac-ninh",
       "name": "BẮC NINH",
       "category": "Địa phương",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -2267,7 +2197,7 @@
       "id": "qttv-radio-pt-quang-tri-hd",
       "name": "QTTV QUẢNG TRỊ",
       "category": "Địa phương",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -2285,7 +2215,7 @@
       "id": "dnrt-radio-pt-tp-da-nang",
       "name": "ĐNRT ĐÀ NẴNG",
       "category": "Địa phương",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -2298,7 +2228,7 @@
       "id": "dnnrtv-radio-pt-tp-dong-nai",
       "name": "ĐNNRTV ĐỒNG NAI",
       "category": "Địa phương",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -2311,7 +2241,7 @@
       "id": "gtv-radio-pt-gia-lai",
       "name": "GTV GIA LAI",
       "category": "Địa phương",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -2324,7 +2254,7 @@
       "id": "thvl-audio-pt-vinh-long",
       "name": "THVL VĨNH LONG",
       "category": "Địa phương",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
@@ -2337,7 +2267,7 @@
       "id": "vov-english-24-7",
       "name": "VOV ENGLISH",
       "category": "VOV",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",

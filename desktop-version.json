@@ -1,7 +1,7 @@
 {
-  "version": "0.6.8",
-  "url": "https://github.com/vinhonhat/QVTVgo/releases/download/v0.5.1/QVTVgo-Desktop-Setup-0.6.8.exe",
-  "sha256": "ea35e706b04f7f0145a6a718e97d1e982fa0b32d01939e3c81ead7e0c1fc986a",
-  "notes": "tinh chỉnh lại cách tải nguồn giúp app khởi động nhanh hơn, Bấm vào logo để tải lại danh sách.",
+  "version": "0.6.8.1",
+  "url": "https://github.com/vinhonhat/QVTVgo/releases/download/v0.5.1/QVTVgo-Desktop-Setup-0.6.8-A2.exe",
+  "sha256": "9c1193fe548033684292ab156c5ebc13a871c3d9d1d2ef9484651d4341461971",
+  "notes": "QVTVgo Media Player 0.6.8-B tinh chỉnh lại cách tải nguồn giúp app khởi động nhanh hơn, Bấm vào logo để tải lại danh sách.",
   "force": true
 }

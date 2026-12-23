@@ -14,13 +14,8 @@
         },
         {
           "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://dethich.pw/vtv1/index.m3u8"
-        },
-        {
-          "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=2"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -38,12 +33,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "http://125hvt.ddns.net:21585/vtv2/playlist.m3u8"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://vmttv.dpdns.org/tv360/?id=vtv2"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -60,18 +50,8 @@
         },
         {
           "label": "QVTVgo",
-          "quality": "SD",
-          "url": "http://125hvt.ddns.net:21585/vtv3/playlist.m3u8"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://dethich.pw/vtv3/index.m3u8"
-        },
-        {
-          "label": "QVTVgo",
           "quality": "",
-          "url": "https://vmttv.dpdns.org/tv360/?id=vtv3"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -88,13 +68,8 @@
         },
         {
           "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://dethich.pw/vtv4/index.m3u8"
-        },
-        {
-          "label": "QVTVgo",
           "quality": "",
-          "url": "https://vmttv.dpdns.org/tv360/?id=vtv4"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -111,8 +86,8 @@
         },
         {
           "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://dethich.pw/vtv5/index.m3u8"
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -130,13 +105,8 @@
         },
         {
           "label": "QVTVgo",
-          "quality": "FHD",
-          "url": "https://dethich.pw/vtv5tnb/index.m3u8"
-        },
-        {
-          "label": "QVTVgo",
           "quality": "",
-          "url": "https://vmttv.dpdns.org/tv360/?id=vtv5-tay-nam-bo"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -154,13 +124,8 @@
         },
         {
           "label": "QVTVgo",
-          "quality": "FHD",
-          "url": "http://dethich.pw/vtv5tn/index.m3u8"
-        },
-        {
-          "label": "QVTVgo",
           "quality": "",
-          "url": "https://vmttv.dpdns.org/tv360/?id=vtv5-tay-nguyen"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -177,13 +142,8 @@
         },
         {
           "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://dethich.pw/vtv6/index.m3u8"
-        },
-        {
-          "label": "QVTVgo",
           "quality": "",
-          "url": "https://vmttv.dpdns.org/tv360/?id=vtv6"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -200,13 +160,8 @@
         },
         {
           "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://dethich.pw/vtv7/index.m3u8"
-        },
-        {
-          "label": "QVTVgo",
           "quality": "",
-          "url": "https://vmttv.dpdns.org/tv360/?id=vtv7"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -223,13 +178,8 @@
         },
         {
           "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://dethich.pw/vtv8/index.m3u8"
-        },
-        {
-          "label": "QVTVgo",
           "quality": "",
-          "url": "https://vmttv.dpdns.org/tv360/?id=vtv8"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -246,13 +196,8 @@
         },
         {
           "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://dethich.pw/vtv9/index.m3u8"
-        },
-        {
-          "label": "QVTVgo",
           "quality": "",
-          "url": "https://vmttv.dpdns.org/tv360/?id=vtv9"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -270,17 +215,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://live.fptplay53.net/live/media/vtv10/live247-hls-avc/index.m3u8"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://dethich.pw/vtv10/index.m3u8"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://vmttv.dpdns.org/tv360/?id=vtv10"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -297,13 +232,8 @@
         },
         {
           "label": "QVTVgo",
-          "quality": "FHD",
-          "url": "https://liveh12.vtvprime.vn/hls/QPTV/index.m3u8"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=19"
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -320,8 +250,8 @@
         },
         {
           "label": "QVTVgo",
-          "quality": "FHD",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=20"
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -329,17 +259,12 @@
       "id": "vietnam-today",
       "name": "VietNam Today",
       "category": "Thiết yếu",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=201"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=9951"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -347,12 +272,12 @@
       "id": "htv1",
       "name": "HTV1",
       "category": "HTV",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=190"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -360,17 +285,12 @@
       "id": "htv2",
       "name": "HTV2",
       "category": "HTV",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=191"
-        },
-        {
-          "label": "QVTVgo",
           "quality": "",
-          "url": "https://live.fptplay53.net/epzhd1/htv2hd_vhls.smil/chunklist.m3u8"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -378,17 +298,12 @@
       "id": "htv3",
       "name": "HTV3",
       "category": "HTV",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=192"
-        },
-        {
-          "label": "QVTVgo",
           "quality": "",
-          "url": "https://live.fptplay53.net/epzhd1/htv3_hls.smil/chunklist.m3u8"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -396,12 +311,12 @@
       "id": "htv4",
       "name": "HTV4",
       "category": "HTV",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=9"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -409,12 +324,12 @@
       "id": "htv5",
       "name": "HTV5",
       "category": "HTV",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=151"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -422,17 +337,12 @@
       "id": "htv7",
       "name": "HTV7",
       "category": "HTV",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=193"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://dethich.pw/htv7/index.m3u8"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -450,12 +360,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://live.fptplay53.net/epzhd1/htv9hd_vhls.smil/chunklist.m3u8"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "FHD",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=194"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -463,12 +368,12 @@
       "id": "htvc-ca-nhac",
       "name": "HTVC Ca Nhạc",
       "category": "HTV",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://live.fptplay53.net/epzhd1/htvcmusic_vhls.smil/chunklist.m3u8"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -476,12 +381,12 @@
       "id": "htvc-du-lich-va-cuoc-song",
       "name": "HTVC Du Lịch và Cuộc Sống",
       "category": "HTV",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=133"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -489,12 +394,12 @@
       "id": "htvc-gia-dinh",
       "name": "HTVC Gia Đình",
       "category": "HTV",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=11"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -502,12 +407,12 @@
       "id": "htvc-phim",
       "name": "HTVC Phim",
       "category": "HTV",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=15"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -515,17 +420,12 @@
       "id": "htvc-phu-nu",
       "name": "HTVC Phụ Nữ",
       "category": "HTV",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=12"
-        },
-        {
-          "label": "QVTVgo",
           "quality": "",
-          "url": "https://live.fptplay53.net/epzhd1/htvcphunu_vhls.smil/chunklist.m3u8"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -533,12 +433,12 @@
       "id": "htvc-thuan-viet",
       "name": "HTVC Thuần Việt",
       "category": "HTV",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=13"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -546,12 +446,12 @@
       "id": "htvc-plus",
       "name": "HTVC Plus",
       "category": "HTV",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=132"
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -559,17 +459,12 @@
       "id": "htv-the-thao",
       "name": "HTV Thể Thao",
       "category": "HTV",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://vmttv.dpdns.org/tv360/?id=htv-the-thao"
-        },
-        {
-          "label": "QVTVgo",
           "quality": "",
-          "url": "https://live.fptplay53.net/live/media/htvthethao/live247-hls-avc/index.m3u8"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -582,7 +477,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv1/master.m3u8"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -596,6 +491,11 @@
           "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv2/master.m3u8"
+        },
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -609,6 +509,11 @@
           "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/bsod999cuteptgyoutuber/1234567890/manifest/sctv3/master.m3u8"
+        },
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -622,6 +527,11 @@
           "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv4/master.m3u8"
+        },
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -629,12 +539,12 @@
       "id": "sctv5",
       "name": "SCTV5",
       "category": "SCTV",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv5/master.m3u8"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -651,13 +561,8 @@
         },
         {
           "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?id=232"
-        },
-        {
-          "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=232"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -671,6 +576,11 @@
           "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv7/master.m3u8"
+        },
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -678,17 +588,12 @@
       "id": "sctv8",
       "name": "SCTV8",
       "category": "SCTV",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv8/master.m3u8"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://vmttv.dpdns.org/ https://vips-livecdn.fptplay.net/live/media/event-04/hls_avc_v6/index.m3u8VTVGo/?sctv8"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -702,6 +607,11 @@
           "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv9/master.m3u8"
+        },
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -709,12 +619,12 @@
       "id": "sctv10",
       "name": "SCTV10",
       "category": "SCTV",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv10/master.m3u8"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -728,6 +638,11 @@
           "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv11/master.m3u8"
+        },
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -741,6 +656,11 @@
           "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv12/master.m3u8"
+        },
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -754,6 +674,11 @@
           "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv13/master.m3u8"
+        },
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -767,6 +692,11 @@
           "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv14/master.m3u8"
+        },
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -784,7 +714,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://liveatmvng.vtvprime.vn/live/data8/SCTV15HD/Live_DASHDRM/SCTV15HD.mpd"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -798,6 +728,11 @@
           "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv16/master.m3u8"
+        },
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -815,7 +750,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://liveatmvng.vtvprime.vn/live/data8/SCTV17/Live_DASHDRM/SCTV17.mpd"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -829,6 +764,11 @@
           "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv18/master.m3u8"
+        },
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -842,6 +782,11 @@
           "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv19/master.m3u8"
+        },
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -855,6 +800,11 @@
           "label": "QVTVgo",
           "quality": "",
           "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv20/master.m3u8"
+        },
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -862,12 +812,12 @@
       "id": "sctv21",
       "name": "SCTV21",
       "category": "SCTV",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv21/master.m3u8"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -885,7 +835,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://liveatmvng.vtvprime.vn/live/data8/SCTV22/Live_DASHDRM/SCTV22.mpd"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -893,12 +843,12 @@
       "id": "sctv23",
       "name": "SCTV Phim Tổng Hợp",
       "category": "SCTV",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv23/master.m3u8"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -911,17 +861,12 @@
         {
           "label": "QVTVgo",
           "quality": "HD",
-          "url": "http://luuchieu.truyenhinhso.vn/media/live/D8F673B9DBBAECC4D440A0B4/index.m3u8"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "HD",
           "url": "https://liveh34.vtvprime.vn/hls/HANOI1TV/index.m3u8"
         },
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=33"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -939,7 +884,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=34"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -957,12 +902,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "http://luuchieu.truyenhinhso.vn/media/live/FEC4E26FBD78CE924E91BC03/index.m3u8"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=48"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -980,7 +920,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://live.fptplay53.net/fnxsd1/tuyenquang_hls.smil/chunklist.m3u8"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -992,18 +932,13 @@
       "sources": [
         {
           "label": "QVTVgo",
-          "quality": "",
-          "url": "https://truyenhinh.vnptvas.vn/live.m3u8?c=vstv362&q=high&pkg=pkg11.hni"
-        },
-        {
-          "label": "QVTVgo",
           "quality": "FHD",
           "url": "https://stream.langsontv.vn/live/2855dfeccb7f49a41a2b0441b3bfeda413c/playlist.m3u8"
         },
         {
           "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=52"
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1021,7 +956,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=68"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1033,18 +968,13 @@
       "sources": [
         {
           "label": "QVTVgo",
-          "quality": "",
-          "url": "https://live.mediatech.vn/live/28595222e707a364251b8724717894baa46/playlist.m3u8"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://cdn.sonlatv.vn/live/28595222e707a364251b8724717894baa46/chunklist.m3u8"
-        },
-        {
-          "label": "QVTVgo",
           "quality": "HD",
           "url": "https://kenhdp-vtvgo.vtvdigital.vn/kenhdp/sonla-720p.m3u8"
+        },
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1061,8 +991,8 @@
         },
         {
           "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=71"
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1080,7 +1010,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=88"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1098,7 +1028,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://stream.langsontv.vn/live/285dabcfc94f52b458688fe7f601524816e/chunklist.m3u8"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1112,6 +1042,11 @@
           "label": "QVTVgo",
           "quality": "",
           "url": "https://cdn.baoquangninh.vn/live/285f5e4256ea38d48eebdc6175909c847fe/chunklist.m3u8"
+        },
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1125,6 +1060,11 @@
           "label": "QVTVgo",
           "quality": "",
           "url": "https://live.baoquangninh.vn/qtvlive/tv3live.m3u8"
+        },
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1142,7 +1082,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "http://live-hq.evgcdn.net/live/285f5f227e988ab4445a2138091d3d62e8d/chunklist.m3u8"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1156,6 +1096,11 @@
           "label": "QVTVgo",
           "quality": "",
           "url": "http://luuchieu.truyenhinhso.vn/media/live/CE1E70274C63655E3F35FE4E/index.m3u8"
+        },
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1171,14 +1116,9 @@
           "url": "https://live.mediatech.vn/live/285a4c99665fdf84e94956c66bc7dc7eb5d/playlist.m3u8"
         },
         {
-          "label": "QVTVgo GitHub",
-          "quality": "",
-          "url": "http://luuchieu.truyenhinhso.vn/media/live/92B1DFD1EC042E0358662585/index.m3u8"
-        },
-        {
           "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=60"
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1194,14 +1134,9 @@
           "url": "https://live.mediatech.vn/live/28548ca35823d41426d8b3da7ed82bdab13/playlist.m3u8"
         },
         {
-          "label": "QVTVgo GitHub",
-          "quality": "",
-          "url": "http://live-hq.evgcdn.net/live/28548ca35823d41426d8b3da7ed82bdab13/chunklist.m3u8"
-        },
-        {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=59"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1219,7 +1154,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "http://live-hq.evgcdn.net/live/285f5449d7d7d2946e0bd2d54b7e60f25a4/chunklist.m3u8"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1233,6 +1168,11 @@
           "label": "QVTVgo",
           "quality": "",
           "url": "https://live.mediatech.vn/live/28597f8fd7ea5064d0f84ab00b3699dfd86/playlist.m3u8"
+        },
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1240,12 +1180,12 @@
       "id": "thanh-hoa",
       "name": "Thanh Hóa",
       "category": "Địa phương",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=89"
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1262,13 +1202,8 @@
         },
         {
           "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://67tz1gnwrvxic.cmccdn.net/hls/NGHEANTV/03.m3u8"
-        },
-        {
-          "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=74"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1276,17 +1211,12 @@
       "id": "th-ha-tinh",
       "name": "Hà Tĩnh",
       "category": "Địa phương",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=58"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://cohauw9bgpvod.vcdn.cloud/httv1/index.m3u8"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1294,12 +1224,12 @@
       "id": "th-quang-tri",
       "name": "Quảng Trị",
       "category": "Địa phương",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=83"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1307,12 +1237,12 @@
       "id": "th-thua-thien-hue",
       "name": "Thừa Thiên Huế",
       "category": "Địa phương",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://live.huetv.com.vn/TRT-Online/playlist.m3u8"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1328,14 +1258,9 @@
           "url": "https://live.mediatech.vn/live/285b59a111d76974225a8e3004bfc31a509/playlist.m3u8"
         },
         {
-          "label": "QVTVgo GitHub",
-          "quality": "",
-          "url": "http://live-hq.evgcdn.net/live/285b59a111d76974225a8e3004bfc31a509/playlist.m3u8"
-        },
-        {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=49"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1351,14 +1276,9 @@
           "url": "https://live.mediatech.vn/live/2859145290d0d7947ef88b6240123b62474/playlist.m3u8"
         },
         {
-          "label": "QVTVgo GitHub",
-          "quality": "",
-          "url": "http://live-hq.evgcdn.net/live/2859145290d0d7947ef88b6240123b62474/playlist.m3u8"
-        },
-        {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=80"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1376,7 +1296,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=81"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1390,6 +1310,11 @@
           "label": "QVTVgo",
           "quality": "HD",
           "url": "http://tldigital-17th06day-tl9648290.duckdns.org/tv.m3u8"
+        },
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1403,6 +1328,11 @@
           "label": "QVTVgo",
           "quality": "",
           "url": "https://cdnbaokhanhhoa.com/live/1332e3a79e27_std.m3u8"
+        },
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1416,6 +1346,11 @@
           "label": "QVTVgo",
           "quality": "",
           "url": "https://cdnbaokhanhhoa.com/live/90405a889081_std.m3u8"
+        },
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1432,8 +1367,8 @@
         },
         {
           "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=51"
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1450,8 +1385,8 @@
         },
         {
           "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=69"
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1468,8 +1403,8 @@
         },
         {
           "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=45"
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1482,7 +1417,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://cloudstreamthdn.tek4tv.vn/live/smil:daknong.smil/playlist.m3u8"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1500,12 +1435,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://luuchieu.truyenhinhso.vn/media/live/6910E4E4CB9096DAFF1E917C/index.m3u8"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "FHD",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=53"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1517,23 +1447,13 @@
       "sources": [
         {
           "label": "QVTVgo",
-          "quality": "",
-          "url": "http://118.107.85.4:1935/live/smil:DNTV2.smil/playlist.m3u8"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://luuchieu.truyenhinhso.vn/media/live/12935D096941E2BA0ABCCF41/index.m3u8"
-        },
-        {
-          "label": "QVTVgo",
           "quality": "HD",
           "url": "https://vtvgolive-ott3.vtvdigital.vn/live/dongnai2tv/chunklist_2.m3u8"
         },
         {
           "label": "QVTVgo",
-          "quality": "FHD",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=255"
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1541,12 +1461,12 @@
       "id": "dong-nai-tv-3",
       "name": "Đồng Nai 3",
       "category": "Địa phương",
-      "enabled": true,
+      "enabled": false,
       "sources": [
         {
           "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://dethich.pw/dongnai3/index.m3u8"
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1563,13 +1483,8 @@
         },
         {
           "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://live-hq.evgcdn.net/live/2851dc2c9af68834814a89e61db0faee561/chunklist.m3u8"
-        },
-        {
-          "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=72"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1586,13 +1501,8 @@
         },
         {
           "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://liveh34.vtvprime.vn/hls/DONGTHAPTV/index.m3u8"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=54"
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1610,12 +1520,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://618b88f69e53b.streamlock.net/THDT2/thdttv2/chunklist.m3u8"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=90"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1632,13 +1537,8 @@
         },
         {
           "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://dethich.pw/thvl1/index.m3u8"
-        },
-        {
-          "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=25"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1655,8 +1555,8 @@
         },
         {
           "label": "QVTVgo",
-          "quality": "FHD",
-          "url": "https://1011154949.vnns.net/CDN-FPT02/THVL2-HD-1080p/playlist.m3u8"
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1673,8 +1573,8 @@
         },
         {
           "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://dethich.pw/thvl3/index.m3u8"
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1691,8 +1591,8 @@
         },
         {
           "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://dethich.pw/thvl4/index.m3u8"
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1706,6 +1606,11 @@
           "label": "QVTVgo",
           "quality": "",
           "url": "https://freem3u.xyz/api/live/play.m3u8?vid=91"
+        },
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1722,18 +1627,8 @@
         },
         {
           "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://tv.angiangtv.vn/live/kgtv/kgtv.m3u8"
-        },
-        {
-          "label": "QVTVgo",
           "quality": "",
-          "url": "https://live.fptplay53.net/epzsd1/angiang01_hls.smil/chunklist.m3u8"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=66"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1751,12 +1646,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://live.fptplay53.net/epzsd1/angiang_hls.smil/chunklist.m3u8"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=35"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1774,7 +1664,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://live.fptplay53.net/epzsd1/angiang03_hls.smil/chunklist.m3u8"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1792,7 +1682,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://live.fptplay53.net/epzsd1/cantho_hls.smil/chunklist.m3u8"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1810,7 +1700,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://live.fptplay53.net/epzsd1/cantho02_vhls.smil/chunklist.m3u8"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1828,7 +1718,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://live.fptplay53.net/epzsd1/cantho03_hls.smil/chunklist.m3u8"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1845,8 +1735,8 @@
         },
         {
           "label": "QVTVgo",
-          "quality": "HD",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=46"
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -1859,12 +1749,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=180"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?id=180"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhbanquyen.png"
         }
       ]
     },
@@ -1877,17 +1762,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://vmttv.dpdns.org/tv360/?id=vtvcab-2-phim-viet-hd"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=175"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "FHD",
-          "url": "https://vmttv.dpdns.org/tv360?id=175"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhbanquyen.png"
         }
       ]
     },
@@ -1900,12 +1775,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=181"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?id=181"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhbanquyen.png"
         }
       ]
     },
@@ -1918,12 +1788,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=182"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?id=182"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhbanquyen.png"
         }
       ]
     },
@@ -1936,12 +1801,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=136"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?id=136"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhbanquyen.png"
         }
       ]
     },
@@ -1954,12 +1814,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=178"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?id=178"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhbanquyen.png"
         }
       ]
     },
@@ -1972,7 +1827,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=189"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhbanquyen.png"
         }
       ]
     },
@@ -1985,12 +1840,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=176"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?id=176"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhbanquyen.png"
         }
       ]
     },
@@ -2003,12 +1853,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=184"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?id=184"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhbanquyen.png"
         }
       ]
     },
@@ -2021,12 +1866,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=185"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?id=185"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhbanquyen.png"
         }
       ]
     },
@@ -2039,12 +1879,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=186"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?id=186"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhbanquyen.png"
         }
       ]
     },
@@ -2057,7 +1892,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=177"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhbanquyen.png"
         }
       ]
     },
@@ -2070,17 +1905,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=187"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?id=187"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "SD",
-          "url": "https://vmttv.dpdns.org/tv360?id=187"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhbanquyen.png"
         }
       ]
     },
@@ -2093,12 +1918,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=179"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?id=179"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhbanquyen.png"
         }
       ]
     },
@@ -2111,12 +1931,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=188"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?id=188"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhbanquyen.png"
         }
       ]
     },
@@ -2128,18 +1943,8 @@
       "sources": [
         {
           "label": "QVTVgo",
-          "quality": "FHD",
-          "url": "https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist1080p.m3u8"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "FHD",
-          "url": "https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbvietnam-tvbanywhereus/playlist.m3u8"
-        },
-        {
-          "label": "QVTVgo",
           "quality": "",
-          "url": "https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbvietnam-tvbanywhereus/playlist.m3u8?_xtfc=6864eb7721a75224098f21dba116e648&_xt=1772525259"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhbanquyen.png"
         }
       ]
     },
@@ -2152,7 +1957,7 @@
         {
           "label": "QVTVgo",
           "quality": "",
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=31"
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhbanquyen.png"
         }
       ]
     },
@@ -2164,8 +1969,8 @@
       "sources": [
         {
           "label": "QVTVgo",
-          "quality": "FHD",
-          "url": "https://vmttv.dpdns.org/tv360/?id=vtvcab-23-golf-channel"
+          "quality": "",
+          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhbanquyen.png"
         }
       ]
     }

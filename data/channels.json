@@ -81,6 +81,11 @@
       "sources": [
         {
           "label": "QVTVgo",
+          "quality": "",
+          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=110"
+        },
+        {
+          "label": "QVTVgo",
           "quality": "HD",
           "url": "https://dethich.pw/vtv5/index.m3u8"
         },
@@ -135,6 +140,11 @@
       "category": "VTV",
       "enabled": true,
       "sources": [
+        {
+          "label": "QVTVgo",
+          "quality": "",
+          "url": "https://vmttv.dpdns.org/tv360/?id=vtv6"
+        },
         {
           "label": "QVTVgo",
           "quality": "HD",

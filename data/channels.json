@@ -88,11 +88,6 @@
           "label": "QVTVgo",
           "quality": "HD",
           "url": "https://dethich.pw/vtv5/index.m3u8"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
@@ -149,11 +144,6 @@
           "label": "QVTVgo",
           "quality": "HD",
           "url": "https://dethich.pw/vtv6/index.m3u8"
-        },
-        {
-          "label": "QVTVgo",
-          "quality": "",
-          "url": "https://raw.githubusercontent.com/vinhonhat/QVTVgo/main/Logo_TV/kenhkhongnguon.png"
         }
       ]
     },
